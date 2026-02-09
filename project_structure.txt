@@ -1,7 +1,7 @@
 СТРУКТУРА ПРОЕКТА
 =================
 Директория: /Users/yanmore/IdeaProjects/multiParser
-Дата создания отчета: 2026-02-05T00:28:32.560296
+Дата создания отчета: 2026-02-09T16:14:50.459963
 
 ================================================================================
 
@@ -18,16 +18,16 @@
 
   [FILE] cookies.properties
     Путь: /Users/yanmore/IdeaProjects/multiParser/cookies.properties
-    Размер: 2024 байт
-    Дата изменения: 2026-02-03T14:51:25.813951054Z
+    Размер: 2153 байт
+    Дата изменения: 2026-02-04T21:51:35.851903858Z
     Содержимое:
     ----------------------------------------
     #Cookies for HTTP requests
     #Auto-generated file
-    #Tue Feb 03 17:51:25 MSK 2026
-    h5api.m.goofish.com.cookies=t\=320c9bc62fb879a0ac360fdc4c8b6d9b; _m_h5_tk_enc\=5974779bd8be7e6e5a84a5a6d958d29e; _samesite_flag_\=true; tfstk\=gKPnataIrctfv6KNi3lCC01ASwX9dXGSLud-2bnPQco6vHdLz3quboUp97UrquqtfuD5R0nrquUzpNCAMyaINbrlDsCxXjdkZWmy2blI_4oYuICAMyaeJ27Y7seKFMZsy0lrLY-a7cgo4Bkz4FzZf4gyY4RFSPosbB-EU4-ZQqg-z4rraN4Zf4lr8ukFSPoszboP7OjrxurY_i0pLpcUVuFi-vm481AyZ5AxKmzEjQ-0s2jS0yoMaQmVRYFUzuSkwjybj7DqjgRHQK8fAQgNy5JWFvusSmQHusNkEPXyLNbMnwME5VhASNvW-vusS47GSK6ILVgdD; mtop_partitioned_detect\=1; _m_h5_tk\=878649d4e789fcb9baf9e47c36c4262c_1770139211225; _tb_token_\=51351e36b76e0; cookie2\=1ecace14e96695ade34a629aad4b61c8; cna\=pqy4qferccmyh01j
-    m.goofish.com.cookies=t\=320c9bc62fb879a0ac360fdc4c8b6d9b; _m_h5_tk_enc\=5974779bd8be7e6e5a84a5a6d958d29e; _samesite_flag_\=true; tfstk\=gKPnataIrctfv6KNi3lCC01ASwX9dXGSLud-2bnPQco6vHdLz3quboUp97UrquqtfuD5R0nrquUzpNCAMyaINbrlDsCxXjdkZWmy2blI_4oYuICAMyaeJ27Y7seKFMZsy0lrLY-a7cgo4Bkz4FzZf4gyY4RFSPosbB-EU4-ZQqg-z4rraN4Zf4lr8ukFSPoszboP7OjrxurY_i0pLpcUVuFi-vm481AyZ5AxKmzEjQ-0s2jS0yoMaQmVRYFUzuSkwjybj7DqjgRHQK8fAQgNy5JWFvusSmQHusNkEPXyLNbMnwME5VhASNvW-vusS47GSK6ILVgdD; mtop_partitioned_detect\=1; _m_h5_tk\=878649d4e789fcb9baf9e47c36c4262c_1770139211225; _tb_token_\=51351e36b76e0; cookie2\=1ecace14e96695ade34a629aad4b61c8; cna\=pqy4qferccmyh01j
-    www.goofish.com.cookies=t\=320c9bc62fb879a0ac360fdc4c8b6d9b; _m_h5_tk_enc\=5974779bd8be7e6e5a84a5a6d958d29e; _samesite_flag_\=true; tfstk\=gKPnataIrctfv6KNi3lCC01ASwX9dXGSLud-2bnPQco6vHdLz3quboUp97UrquqtfuD5R0nrquUzpNCAMyaINbrlDsCxXjdkZWmy2blI_4oYuICAMyaeJ27Y7seKFMZsy0lrLY-a7cgo4Bkz4FzZf4gyY4RFSPosbB-EU4-ZQqg-z4rraN4Zf4lr8ukFSPoszboP7OjrxurY_i0pLpcUVuFi-vm481AyZ5AxKmzEjQ-0s2jS0yoMaQmVRYFUzuSkwjybj7DqjgRHQK8fAQgNy5JWFvusSmQHusNkEPXyLNbMnwME5VhASNvW-vusS47GSK6ILVgdD; mtop_partitioned_detect\=1; _m_h5_tk\=878649d4e789fcb9baf9e47c36c4262c_1770139211225; _tb_token_\=51351e36b76e0; cookie2\=1ecace14e96695ade34a629aad4b61c8; cna\=pqy4qferccmyh01j
+    #Thu Feb 05 00:39:52 MSK 2026
+    h5api.m.goofish.com.cookies=t\=00d37e5d156bb9e67e00a76ee26e7e90; cna\=l6oKIqg5f3ECAW2sNyg39qsC; _m_h5_tk_enc\=298746faee8cca493e2e0421bbef24e8; _samesite_flag_\=true; tfstk\=gYtSfbGwYBKqpIk-97k41eeEBCsQAxowwJ6pIpEzpgIJpM9pK65P868bOIdD8L5yYE1BMI1RzUJEAIRDiQJyLpeCpISR-U5Fa6sBKCMq_cowELjh2flZbCxwNVjh9DSKuidl37bj_cowE2iyI0cwzbkT19XdvTQLv-HfB9ILy6ddMZBOQ7IdvBHfMTXRp7BdeZBApsCdvMdpHx6FMTIdvBpxh9bwAV6jF6JSd7JUdE0BYLCbvkKjPa16eyrLvn65PavRGLJycT_51wG2H5-6BLKGdHDTR6654QEN1eraR-_gvt1Zhxa3-ZpFV3EEcPrOytXD3xMbWJbRnt6Khxa3FaBcFZkjh7Lh.; mtop_partitioned_detect\=1; _tb_token_\=539f7e568b573; _m_h5_tk\=17ccd2c44c806bfb7e68d342d7106aa1_1770248374840; xlly_s\=1; cookie2\=18b5d5455e0aa01c2e5a7a56afb4b426
+    m.goofish.com.cookies=t\=00d37e5d156bb9e67e00a76ee26e7e90; cna\=l6oKIqg5f3ECAW2sNyg39qsC; _m_h5_tk_enc\=298746faee8cca493e2e0421bbef24e8; _samesite_flag_\=true; tfstk\=gYtSfbGwYBKqpIk-97k41eeEBCsQAxowwJ6pIpEzpgIJpM9pK65P868bOIdD8L5yYE1BMI1RzUJEAIRDiQJyLpeCpISR-U5Fa6sBKCMq_cowELjh2flZbCxwNVjh9DSKuidl37bj_cowE2iyI0cwzbkT19XdvTQLv-HfB9ILy6ddMZBOQ7IdvBHfMTXRp7BdeZBApsCdvMdpHx6FMTIdvBpxh9bwAV6jF6JSd7JUdE0BYLCbvkKjPa16eyrLvn65PavRGLJycT_51wG2H5-6BLKGdHDTR6654QEN1eraR-_gvt1Zhxa3-ZpFV3EEcPrOytXD3xMbWJbRnt6Khxa3FaBcFZkjh7Lh.; mtop_partitioned_detect\=1; _tb_token_\=539f7e568b573; _m_h5_tk\=17ccd2c44c806bfb7e68d342d7106aa1_1770248374840; xlly_s\=1; cookie2\=18b5d5455e0aa01c2e5a7a56afb4b426
+    www.goofish.com.cookies=t\=00d37e5d156bb9e67e00a76ee26e7e90; cna\=l6oKIqg5f3ECAW2sNyg39qsC; _m_h5_tk_enc\=298746faee8cca493e2e0421bbef24e8; _samesite_flag_\=true; tfstk\=gYtSfbGwYBKqpIk-97k41eeEBCsQAxowwJ6pIpEzpgIJpM9pK65P868bOIdD8L5yYE1BMI1RzUJEAIRDiQJyLpeCpISR-U5Fa6sBKCMq_cowELjh2flZbCxwNVjh9DSKuidl37bj_cowE2iyI0cwzbkT19XdvTQLv-HfB9ILy6ddMZBOQ7IdvBHfMTXRp7BdeZBApsCdvMdpHx6FMTIdvBpxh9bwAV6jF6JSd7JUdE0BYLCbvkKjPa16eyrLvn65PavRGLJycT_51wG2H5-6BLKGdHDTR6654QEN1eraR-_gvt1Zhxa3-ZpFV3EEcPrOytXD3xMbWJbRnt6Khxa3FaBcFZkjh7Lh.; mtop_partitioned_detect\=1; _tb_token_\=539f7e568b573; _m_h5_tk\=17ccd2c44c806bfb7e68d342d7106aa1_1770248374840; xlly_s\=1; cookie2\=18b5d5455e0aa01c2e5a7a56afb4b426
     ----------------------------------------
 
   [FILE] pom.xml
@@ -180,10 +180,16 @@
     ----------------------------------------
   [DIR] logs
 
+    [FILE] parser.log
+      Путь: /Users/yanmore/IdeaProjects/multiParser/logs/parser.log
+      Размер: 10373 байт
+      Дата изменения: 2026-02-04T21:51:35.859579302Z
+      [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
   [FILE] dependency-reduced-pom.xml
     Путь: /Users/yanmore/IdeaProjects/multiParser/dependency-reduced-pom.xml
     Размер: 2216 байт
-    Дата изменения: 2026-02-03T14:49:53.54406669Z
+    Дата изменения: 2026-02-04T21:39:23.439817943Z
     Содержимое:
     ----------------------------------------
     <?xml version="1.0" encoding="UTF-8"?>
@@ -258,8 +264,8 @@
 
     [FILE] whitelist.txt
       Путь: /Users/yanmore/IdeaProjects/multiParser/data/whitelist.txt
-      Размер: 136 байт
-      Дата изменения: 2026-02-03T07:11:17.257484577Z
+      Размер: 156 байт
+      Дата изменения: 2026-02-04T22:10:30.650796285Z
       Содержимое:
       ----------------------------------------
       # Whitelist - authorized users
@@ -269,6 +275,8 @@
       1080595280
       1652510924
       5328022266
+      728491659
+      7755640650
       ----------------------------------------
     [DIR] user_queries
 
@@ -293,7 +301,6 @@
         ----------------------------------------
     [DIR] logs
     [DIR] user_products
-    [DIR] sent_products
     [DIR] user_settings
 
       [FILE] 6937423668.json
@@ -308,7 +315,7 @@
       [FILE] 5279294557.json
         Путь: /Users/yanmore/IdeaProjects/multiParser/data/user_settings/5279294557.json
         Размер: 334 байт
-        Дата изменения: 2026-02-02T19:34:08.646637973Z
+        Дата изменения: 2026-02-04T21:48:00.466318137Z
         Содержимое:
         ----------------------------------------
         {"checkInterval":20,"maxAgeMinutes":1440,"maxPages":20,"rowsPerPage":30,"priceCurrency":"rubles","notifyNewOnly":true,"notifyTelegram":true,"notifyEmail":false,"notifySound":true,"minPrice":0.0,"maxPrice":0.0,"locations":[],"excludedKeywords":[],"enableProxy":false,"proxyAddress":"","proxyPort":0,"requestDelay":2000,"maxRetries":3}
@@ -325,11 +332,11 @@
 
       [FILE] 1080595280.json
         Путь: /Users/yanmore/IdeaProjects/multiParser/data/user_settings/1080595280.json
-        Размер: 335 байт
-        Дата изменения: 2026-01-29T10:53:09.510649779Z
+        Размер: 334 байт
+        Дата изменения: 2026-02-04T21:51:35.859090386Z
         Содержимое:
         ----------------------------------------
-        {"checkInterval":20,"maxAgeMinutes":1440,"maxPages":3,"rowsPerPage":500,"priceCurrency":"rubles","notifyNewOnly":false,"notifyTelegram":true,"notifyEmail":false,"notifySound":true,"minPrice":0.0,"maxPrice":0.0,"locations":[],"excludedKeywords":[],"enableProxy":false,"proxyAddress":"","proxyPort":0,"requestDelay":2000,"maxRetries":3}
+        {"checkInterval":20,"maxAgeMinutes":720,"maxPages":3,"rowsPerPage":500,"priceCurrency":"rubles","notifyNewOnly":false,"notifyTelegram":true,"notifyEmail":false,"notifySound":true,"minPrice":0.0,"maxPrice":0.0,"locations":[],"excludedKeywords":[],"enableProxy":false,"proxyAddress":"","proxyPort":0,"requestDelay":2000,"maxRetries":3}
         ----------------------------------------
 
     [FILE] user_6937423668_queries.txt
@@ -356,10 +363,476 @@
         ----------------------------------------
       [DIR] sent_products
 
+        [FILE] user_1080595280.txt
+          Путь: /Users/yanmore/IdeaProjects/multiParser/data/data/sent_products/user_1080595280.txt
+          Размер: 6412 байт
+          Дата изменения: 2026-02-04T21:51:35.857664222Z
+          Содержимое:
+          ----------------------------------------
+          1018552935751
+          1021076252581
+          1020273457969
+          1019399682579
+          1021057964980
+          1020878948871
+          1018504967125
+          1020934700492
+          1021066064827
+          1020926864776
+          1020835288055
+          1019211102545
+          1018775939747
+          1019434486519
+          1021019524575
+          1020243765911
+          1018732403199
+          1021021840315
+          1020208025178
+          1020288597070
+          1020293921978
+          1018588059321
+          1019175378947
+          1018619683454
+          1019421314974
+          1018547699718
+          1018525883087
+          1020294285850
+          1020982348601
+          1019159218757
+          1020082541118
+          1018703707577
+          1019432774678
+          1020288621147
+          1021061784537
+          1021072956566
+          1020801184094
+          1018602999745
+          1020899936720
+          1019151902738
+          1021019172647
+          1020025693937
+          1018715475687
+          1018722663592
+          1019343838129
+          1018719079273
+          1018621155713
+          1019264710612
+          1019420958240
+          1020288025367
+          1018693711046
+          1018687047124
+          1020821196971
+          1021063872990
+          1020812488300
+          1020989244808
+          1019286026335
+          1019428746531
+          1020288085672
+          1020156985201
+          1020122689372
+          1020204929861
+          1020974004974
+          1020054081225
+          1019285662032
+          1021009172123
+          1019249774500
+          1019385818965
+          1021049352252
+          1019416502535
+          1019449526434
+          1020977924328
+          1020199141763
+          1020868456373
+          1020077529289
+          1018768571912
+          1019320658381
+          1019205686128
+          1021081308555
+          1020054581278
+          1018672155835
+          1020102969366
+          1018791687986
+          1020206353219
+          1020910592719
+          1018711619740
+          1021087072525
+          1018787747034
+          1020945016254
+          1020844092960
+          1018547639648
+          1020255677846
+          1019407374963
+          1018531903619
+          1020810444776
+          1018733767332
+          1019347142182
+          1019278358852
+          1021045772296
+          1020889568662
+          1018545591265
+          1019404846653
+          1020095997911
+          1018761935584
+          1018750095294
+          1020097301129
+          1019381230376
+          1020020277803
+          1020805876889
+          1020902320311
+          1021057936434
+          1018749027587
+          1018778371456
+          1020300641968
+          1019297950612
+          1020895864146
+          1018566855570
+          1019343102926
+          1020983064175
+          1020086905934
+          1020984608477
+          1019437806092
+          1020295033405
+          1020272557066
+          1018711735171
+          1020064609831
+          1019153542065
+          1021084768484
+          1019362202337
+          1018624027050
+          1020309329112
+          1019362150369
+          1019328438530
+          1019253110620
+          1018715747542
+          1019422094762
+          1019362022242
+          1021067236777
+          1020156921673
+          1020236589605
+          1019212670499
+          1018629427728
+          1018765199535
+          1019222146671
+          1020901472402
+          1019435462251
+          1019432798452
+          1020183389402
+          1019362022256
+          1019156174877
+          1018785511860
+          1019187866766
+          1021093428699
+          1020058101198
+          1018518647465
+          1019263582636
+          1020880608618
+          1019256510184
+          1020912576977
+          1020939096198
+          1020085597531
+          1018711819203
+          1021068504268
+          1020297509899
+          1019181418934
+          1020085601673
+          1019316922539
+          1019364070680
+          1018711499225
+          1019409466322
+          1020893356125
+          1020296029895
+          1018609631701
+          1018713003527
+          1019365202995
+          1018530775528
+          1020282513858
+          1020099305550
+          1020106945411
+          1020286673872
+          1018766195231
+          1018715755248
+          1019411810400
+          1018710595667
+          1019408498176
+          1018592339260
+          1020283121091
+          1021074636928
+          1020167653823
+          1018678647437
+          1020816488575
+          1018706479410
+          1021001532203
+          1018648611505
+          1020905532745
+          1020907096785
+          1019320382570
+          1018579875135
+          1020072033865
+          1018789247181
+          1021059384178
+          1018692599746
+          1020979464476
+          1019272542272
+          1020289681430
+          1018752123519
+          1019389886311
+          1019158206423
+          1020203465067
+          1018612427439
+          1019406266002
+          1018598879716
+          1018521471162
+          1020207833627
+          1021096248084
+          1019430514038
+          1018629059968
+          1019270062123
+          1019237426372
+          1020972632733
+          1020809004993
+          1020796088864
+          1021071724046
+          1019218382201
+          1021059084684
+          1021018952973
+          1018530503703
+          1020039621616
+          1018666355717
+          1018523011495
+          1020831484316
+          1019270898483
+          1019241834862
+          1020819692702
+          1020043849494
+          1020113141685
+          1020161001003
+          1020283789100
+          1020058077196
+          1020058353164
+          1020907004077
+          1020251317222
+          1019326258584
+          1019132046651
+          1021075292606
+          1018783623662
+          1018663295867
+          1019233470704
+          1020110357555
+          1018635203068
+          1018749995766
+          1019141486888
+          1019438134856
+          1020923536966
+          1018772699256
+          1018715775282
+          1021020276194
+          1020038697959
+          1019373182162
+          1018711747524
+          1019233330213
+          1020038645256
+          1018529499378
+          1020798812182
+          1019341874845
+          1019316018286
+          1020152585780
+          1020928372190
+          1020233725892
+          1019266606279
+          1018711575587
+          1020248217400
+          1019413654409
+          1019411734776
+          1019176158888
+          1019325918402
+          1018528703415
+          1020317317725
+          1021085972271
+          1020101525971
+          1019427002543
+          1020969072702
+          1018764139644
+          1020102817897
+          1018776263675
+          1020266201027
+          1020162269104
+          1018751983903
+          1018590175575
+          1020295609490
+          1019362298203
+          1020319361613
+          1019365434109
+          1021089856433
+          1018786251739
+          1019439354755
+          1018621287705
+          1018711199824
+          1020205665756
+          1019291942084
+          1020066793602
+          1020881904495
+          1019410734801
+          1021048348403
+          1018715415847
+          1020243873734
+          1020256065299
+          1018781383007
+          1019361614850
+          1019155654992
+          1019433490632
+          1021019484284
+          1019148762700
+          1020057741669
+          1020077005647
+          1020937296323
+          1019366414059
+          1021023432535
+          1019361954443
+          1018526679296
+          1020298329898
+          1020813260336
+          1020283073932
+          1018619255444
+          1019262658358
+          1019244606333
+          1019219346927
+          1019176318766
+          1020232273678
+          1021063084183
+          1018773343609
+          1018778475366
+          1020136113211
+          1020888436566
+          1020244121659
+          1019238902393
+          1020068465191
+          1018571411041
+          1019414590351
+          1018540347631
+          1019221238912
+          1018756783392
+          1018715563316
+          1020154637517
+          1018614015320
+          1020877572216
+          1020136169468
+          1020836560377
+          1019415974661
+          1020179349587
+          1018775791003
+          1020286629670
+          1018603311466
+          1018665947521
+          1018736519938
+          1019230978895
+          1019386046053
+          1018766707444
+          1020931844130
+          1018620471407
+          1020257097358
+          1020853944423
+          1020270457033
+          1019300910522
+          1020295769214
+          1018542455829
+          1020067861119
+          1018734967158
+          1020269409051
+          1021055176674
+          1019415838623
+          1021020264434
+          1019392314201
+          1018711139982
+          1020284673054
+          1020815132006
+          1019449266227
+          1021095352124
+          1021075312228
+          1021074940409
+          1020209365272
+          1020068001332
+          1020244277436
+          1018526351777
+          1020094781931
+          1019361982471
+          1018501563436
+          1018776691973
+          1018601591420
+          1018756919963
+          1020889304455
+          1018756883786
+          1020210697500
+          1021022640784
+          1019324886147
+          1019133774591
+          1019426878329
+          1021072612039
+          1019232454753
+          1020292245382
+          1021071332035
+          1018707283486
+          1021060644839
+          1018619811713
+          1020331145473
+          1021016672453
+          1021079972474
+          1020247489959
+          1019358542545
+          1020847172462
+          1018729403817
+          1020207941729
+          1020107157879
+          1019401798187
+          1019325962908
+          1020225317591
+          1019266566935
+          1018782087922
+          1020814860503
+          1019414906215
+          1018770319178
+          1018621471829
+          1018555355748
+          1018715531898
+          1021000384569
+          1019170163000
+          1019185802358
+          1020294645703
+          1019176454636
+          1021022640878
+          1019243950254
+          1018526099027
+          1020089801591
+          1019147378882
+          1021094480675
+          1018756975405
+          1020835460812
+          1019158122606
+          1020304353919
+          1018523571658
+          1019392042098
+          1021019160765
+          1019301510351
+          1018613879867
+          1020863416235
+          1019411022421
+          1020792932460
+          1019254110025
+          1020977440750
+          1019436198448
+          1020861196986
+          1018496687051
+          1019326246107
+          1020300789016
+          1020945912573
+          1020291173027
+          1021019716287
+          1018766615505
+          ----------------------------------------
+
     [FILE] user_1080595280_queries.txt
       Путь: /Users/yanmore/IdeaProjects/multiParser/data/user_1080595280_queries.txt
       Размер: 22 байт
-      Дата изменения: 2026-02-02T19:27:03.908549685Z
+      Дата изменения: 2026-02-04T21:48:00.46336806Z
       Содержимое:
       ----------------------------------------
       cav empt
@@ -367,22 +840,82 @@
       ----------------------------------------
     [DIR] backups
 
+      [FILE] user_settings_1080595280.json_20260205_004017.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_settings_1080595280.json_20260205_004017.backup.gz
+        Размер: 234 байт
+        Дата изменения: 2026-02-04T21:51:35.857163514Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] data_sent_products_user_1080595280.txt_20260205_003845.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/data_sent_products_user_1080595280.txt_20260205_003845.backup.gz
+        Размер: 161 байт
+        Дата изменения: 2026-02-04T21:51:35.853757979Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004102.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004102.backup.gz
+        Размер: 3859 байт
+        Дата изменения: 2026-02-04T21:51:35.855270726Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004247.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004247.backup.gz
+        Размер: 35739 байт
+        Дата изменения: 2026-02-04T21:51:35.856767682Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] data_sent_products_user_1080595280.txt_20260205_004309.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/data_sent_products_user_1080595280.txt_20260205_004309.backup.gz
+        Размер: 2672 байт
+        Дата изменения: 2026-02-04T21:51:35.854298311Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
       [FILE] data_sent_products_user_1080595280.txt_20260203_175210.backup.gz
         Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/data_sent_products_user_1080595280.txt_20260203_175210.backup.gz
         Размер: 5097 байт
-        Дата изменения: 2026-02-03T14:52:10.605408185Z
+        Дата изменения: 2026-02-04T21:51:35.852599273Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004143.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004143.backup.gz
+        Размер: 35556 байт
+        Дата изменения: 2026-02-04T21:51:35.856223058Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004206.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004206.backup.gz
+        Размер: 35556 байт
+        Дата изменения: 2026-02-04T21:51:35.856385599Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] data_sent_products_user_1080595280.txt_20260205_004203.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/data_sent_products_user_1080595280.txt_20260205_004203.backup.gz
+        Размер: 2666 байт
+        Дата изменения: 2026-02-04T21:51:35.854001312Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004041.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004041.backup.gz
+        Размер: 3859 байт
+        Дата изменения: 2026-02-04T21:51:35.855128477Z
         [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
 
       [FILE] data_sent_products_user_1080595280.txt_20260203_175138.backup.gz
         Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/data_sent_products_user_1080595280.txt_20260203_175138.backup.gz
         Размер: 5014 байт
-        Дата изменения: 2026-02-03T14:51:38.541759687Z
+        Дата изменения: 2026-02-04T21:51:35.852304774Z
+        [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
+
+      [FILE] user_products_1080595280.json_20260205_004311.backup.gz
+        Путь: /Users/yanmore/IdeaProjects/multiParser/data/backups/user_products_1080595280.json_20260205_004311.backup.gz
+        Размер: 35739 байт
+        Дата изменения: 2026-02-04T21:51:35.85687314Z
         [БИНАРНЫЙ ФАЙЛ ИЛИ СЛИШКОМ БОЛЬШОЙ]
 
     [FILE] user_5279294557_queries.txt
       Путь: /Users/yanmore/IdeaProjects/multiParser/data/user_5279294557_queries.txt
       Размер: 22 байт
-      Дата изменения: 2026-02-02T19:45:57.607690885Z
+      Дата изменения: 2026-02-04T21:48:00.464137267Z
       Содержимое:
       ----------------------------------------
       Stone Island
@@ -392,7 +925,7 @@
     [FILE] access_requests.txt
       Путь: /Users/yanmore/IdeaProjects/multiParser/data/access_requests.txt
       Размер: 127 байт
-      Дата изменения: 2026-02-02T20:41:57.113833027Z
+      Дата изменения: 2026-02-04T21:48:00.451339709Z
       Содержимое:
       ----------------------------------------
       6937423668|2026-01-29 13:55:59|unauthorized_command
@@ -408,7 +941,7 @@
         [FILE] logback.xml
           Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/resources/logback.xml
           Размер: 2027 байт
-          Дата изменения: 2026-02-02T19:12:37.291007929Z
+          Дата изменения: 2026-02-04T21:48:00.478272905Z
           Содержимое:
           ----------------------------------------
           <?xml version="1.0" encoding="UTF-8"?>
@@ -493,7 +1026,7 @@
         [FILE] config.properties
           Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/resources/config.properties
           Размер: 1369 байт
-          Дата изменения: 2026-02-03T07:12:13.454979989Z
+          Дата изменения: 2026-02-04T21:51:35.862272172Z
           Содержимое:
           ----------------------------------------
           # ======================
@@ -545,7 +1078,7 @@
           # API Configuration
           api.goofish.base_url=https://h5api.m.goofish.com
           api.goofish.search.endpoint=/h5/mtop.taobao.idlemtopsearch.pc.search/1.0/
-          api.goofish.delay.between.requests=2000
+          api.goofish.delay.between.requests=5000
           api.goofish.max.products.per.page=500
           ----------------------------------------
       [DIR] java
@@ -874,8 +1407,8 @@
 
               [FILE] ThreadManager.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/core/ThreadManager.java
-                Размер: 17407 байт
-                Дата изменения: 2026-02-02T19:12:03.987035871Z
+                Размер: 12574 байт
+                Дата изменения: 2026-02-04T21:51:35.860884508Z
                 Содержимое:
                 ----------------------------------------
                 package com.parser.core;
@@ -890,18 +1423,11 @@
                 import com.parser.storage.UserSentProductsManager;
                 import com.parser.storage.WhitelistManager;
                 import com.parser.telegram.TelegramNotificationService;
-                import org.slf4j.Logger;
-                import org.slf4j.LoggerFactory;
                 
                 import java.util.*;
                 import java.util.concurrent.*;
                 
-                /**
-                 * Управление потоками парсеров пользователей
-                 */
                 public class ThreadManager {
-                    private static final Logger logger = LoggerFactory.getLogger(ThreadManager.class);
-                
                     private final Map<Long, UserSession> userSessions = new ConcurrentHashMap<>();
                     private final ThreadPoolExecutor threadPool;
                     private final ScheduledExecutorService scheduler;
@@ -909,6 +1435,15 @@
                     private int totalProductsFound = 0;
                     private int totalRequestsMade = 0;
                     private final Date startTime = new Date();
+                
+                    // Список User-Agent для ротации
+                    private static final String[] USER_AGENTS = {
+                            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                            "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/121.0",
+                            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                            "Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/15E148 Safari/604.1"
+                    };
                 
                     public ThreadManager() {
                         int coreSize = Config.getThreadPoolCoreSize();
@@ -920,46 +1455,11 @@
                                 workQueue, new ThreadPoolExecutor.CallerRunsPolicy());
                 
                         scheduler = Executors.newScheduledThreadPool(1);
-                
-                        // Логирование статистики каждые 10 минут
-                        scheduler.scheduleAtFixedRate(this::logStatistics, 10, 10, TimeUnit.MINUTES);
-                
-                        // 🔴 ПРОВЕРКА COOKIES ПЕРЕД АВТООБНОВЛЕНИЕМ
-                        if (Config.getCookieAutoUpdate() && CookieService.hasValidCookies()) {
-                            int interval = Config.getCookieUpdateInterval();
-                            scheduler.scheduleAtFixedRate(() -> {
-                                try {
-                                    if (Config.isDynamicCookiesEnabled()) {
-                                        logger.info("Auto-updating cookies...");
-                                        CookieService.refreshCookies("www.goofish.com");
-                                    }
-                                } catch (Exception e) {
-                                    logger.error("Cookie auto-update failed: {}", e.getMessage());
-                                }
-                            }, interval, interval, TimeUnit.MINUTES);
-                        } else {
-                            logger.warn("⚠️ Cookie auto-update disabled: cookies not valid");
-                        }
-                
-                        logger.info("ThreadManager initialized: core={}, max={}", coreSize, maxSize);
                     }
                 
                     public boolean startUserParser(long userId) {
-                        logger.info("Starting parser for user {}", userId);
-                
-                        // 🔴 ПРОВЕРКА WHITELIST
                         if (!WhitelistManager.isUserAllowed(userId)) {
-                            logger.warn("User {} not in whitelist", userId);
                             TelegramNotificationService.sendMessage(userId, "❌ You are not authorized to use this bot");
-                            return false;
-                        }
-                
-                        // 🔴 ПРОВЕРКА COOKIES ПЕРЕД ЗАПУСКОМ
-                        if (!CookieService.hasValidCookies()) {
-                            logger.error("Cannot start parser for user {}: cookies not valid", userId);
-                            TelegramNotificationService.sendMessage(userId,
-                                    "❌ Parser cannot start: cookies not valid!\n" +
-                                            "Please wait for administrator to refresh cookies.");
                             return false;
                         }
                 
@@ -980,7 +1480,6 @@
                 
                         threadPool.submit(() -> runUserParser(session));
                 
-                        logger.info("Parser started for user {}: {} queries", userId, queries.size());
                         TelegramNotificationService.sendMessage(userId,
                                 "✅ Parser started!\nQueries: " + queries.size() + "\nCheck interval: " + settings.getCheckInterval() + " sec");
                 
@@ -991,29 +1490,10 @@
                         long userId = session.getUserId();
                         session.setRunning(true);
                 
-                        logger.info("Parser loop started for user {}", userId);
-                
                         try {
                             SiteParser parser = ParserFactory.createParser("goofish");
                 
                             while (session.isRunning() && !Thread.currentThread().isInterrupted()) {
-                                // 🔴 ПРОВЕРКА COOKIES ПЕРЕД КАЖДОЙ ИТЕРАЦИЕЙ
-                                if (!CookieService.hasValidCookies()) {
-                                    logger.warn("Cookies invalid for user {}, pausing parser", userId);
-                                    TelegramNotificationService.sendMessage(userId,
-                                            "⚠️ Parser paused: cookies need refresh\n" +
-                                                    "Waiting for administrator action...");
-                
-                                    // Ждем восстановления cookies
-                                    while (!CookieService.hasValidCookies() && session.isRunning()) {
-                                        Thread.sleep(60000); // Проверяем каждую минуту
-                                    }
-                
-                                    if (session.isRunning()) {
-                                        TelegramNotificationService.sendMessage(userId, "✅ Cookies restored, resuming parser");
-                                    }
-                                }
-                
                                 for (String query : session.getQueries()) {
                                     if (!session.isRunning()) break;
                 
@@ -1031,33 +1511,16 @@
                                         if (!products.isEmpty()) {
                                             session.addProductsFound(products.size());
                                             totalProductsFound += products.size();
-                
                                             sendProductNotifications(userId, products, query, session.getSettings());
-                
                                             UserDataManager.addUserProducts(userId, products);
                                         }
                 
                                         Thread.sleep(Config.getInt("api.goofish.delay.between.requests", 2000));
                 
                                     } catch (Exception e) {
-                                        logger.error("Error searching '{}' for user {}: {}", query, userId, e.getMessage());
                                         session.incrementErrors();
                                         session.setLastError("Search error: " + e.getMessage());
-                
-                                        TelegramNotificationService.sendMessage(userId,
-                                                "❌ Ошибка при поиске '" + query + "': " + e.getMessage());
-                
                                         Thread.sleep(5000);
-                                    }
-                                }
-                
-                                // Обновляем cookies после полного цикла
-                                if (session.isRunning() && Config.isDynamicCookiesEnabled() && CookieService.hasValidCookies()) {
-                                    try {
-                                        logger.info("🔄 Обновление cookies после цикла (user={})", userId);
-                                        CookieService.refreshCookies("www.goofish.com");
-                                    } catch (Exception e) {
-                                        logger.warn("Cookie refresh after cycle failed (user={}): {}", userId, e.getMessage());
                                     }
                                 }
                 
@@ -1071,9 +1534,7 @@
                 
                         } catch (InterruptedException e) {
                             Thread.currentThread().interrupt();
-                            logger.info("Parser thread interrupted for user {}", userId);
                         } catch (Exception e) {
-                            logger.error("Parser error for user {}: {}", userId, e.getMessage(), e);
                             TelegramNotificationService.sendMessage(userId,
                                     "❌ Критическая ошибка парсера: " + e.getMessage());
                         } finally {
@@ -1089,8 +1550,6 @@
                         if (products == null || products.isEmpty()) {
                             return;
                         }
-                
-                        logger.info("Отправка уведомлений: {} товаров для пользователя {}", products.size(), userId);
                 
                         Set<String> productIds = new HashSet<>();
                         Map<String, Product> productMap = new HashMap<>();
@@ -1110,7 +1569,6 @@
                         }
                 
                         if (newProductIds.isEmpty()) {
-                            logger.debug("Нет новых товаров для пользователя {}", userId);
                             return;
                         }
                 
@@ -1121,9 +1579,6 @@
                                 productsToSend.add(p);
                             }
                         }
-                
-                        logger.info("Будет отправлено {} новых товаров пользователю {} (всего найдено {})",
-                                productsToSend.size(), userId, products.size());
                 
                         UserSentProductsManager.markProductsAsSent(userId, newProductIds);
                 
@@ -1146,7 +1601,7 @@
                                 Thread.currentThread().interrupt();
                                 break;
                             } catch (Exception e) {
-                                logger.error("Ошибка отправки уведомления для товара {}: {}", p.getId(), e.getMessage());
+                                // Не логируем ошибки отправки
                             }
                         }
                     }
@@ -1154,16 +1609,12 @@
                     private void sendProductWithPhoto(long userId, Product p, int number, int total) {
                         try {
                             String caption = formatProductCaption(p, number, total);
-                
                             boolean sent = TelegramNotificationService.sendPhotoWithHtmlCaption(userId,
                                     p.getCoverImageUrl(), caption);
-                
                             if (!sent) {
                                 sendProductAsText(userId, p, number, total);
                             }
                         } catch (Exception e) {
-                            logger.warn("Failed to send photo for product {}, sending as text: {}",
-                                    p.getId(), e.getMessage());
                             sendProductAsText(userId, p, number, total);
                         }
                     }
@@ -1173,7 +1624,7 @@
                             String message = formatProductCaption(p, number, total);
                             TelegramNotificationService.sendHtmlMessage(userId, message);
                         } catch (Exception e) {
-                            logger.error("Failed to send product text for {}: {}", p.getId(), e.getMessage());
+                            // Не логируем ошибки
                         }
                     }
                 
@@ -1217,7 +1668,6 @@
                         if (session != null) {
                             session.setRunning(false);
                             userSessions.remove(userId);
-                            logger.info("Parser stopped for user {}", userId);
                             return true;
                         }
                         return false;
@@ -1227,7 +1677,6 @@
                         UserSession session = userSessions.get(userId);
                         if (session != null && session.isRunning()) {
                             session.setPaused(true);
-                            logger.info("Parser paused for user {}", userId);
                             return true;
                         }
                         return false;
@@ -1237,7 +1686,6 @@
                         UserSession session = userSessions.get(userId);
                         if (session != null && session.isPaused()) {
                             session.setPaused(false);
-                            logger.info("Parser resumed for user {}", userId);
                             return true;
                         }
                         return false;
@@ -1256,16 +1704,7 @@
                         stats.put("uptime", System.currentTimeMillis() - startTime.getTime());
                         stats.put("activeThreads", threadPool.getActiveCount());
                         stats.put("poolSize", threadPool.getPoolSize());
-                        stats.put("dynamicCookiesEnabled", Config.isDynamicCookiesEnabled());
-                        stats.put("cookiesValid", CookieService.hasValidCookies());
                         return stats;
-                    }
-                
-                    private void logStatistics() {
-                        logger.info("Stats: users={}, products={}, requests={}, threads={}/{}, cookiesValid={}",
-                                userSessions.size(), totalProductsFound, totalRequestsMade,
-                                threadPool.getActiveCount(), threadPool.getPoolSize(),
-                                CookieService.hasValidCookies());
                     }
                 
                     public List<Long> getActiveUsers() {
@@ -1278,8 +1717,6 @@
                     }
                 
                     public void shutdown() {
-                        logger.info("Shutting down ThreadManager...");
-                
                         for (long userId : new ArrayList<>(userSessions.keySet())) {
                             stopUserParser(userId);
                         }
@@ -1294,7 +1731,6 @@
                             if (!scheduler.awaitTermination(10, TimeUnit.SECONDS)) {
                                 scheduler.shutdownNow();
                             }
-                            logger.info("ThreadManager shutdown complete");
                         } catch (InterruptedException e) {
                             threadPool.shutdownNow();
                             scheduler.shutdownNow();
@@ -2963,11 +3399,11 @@
 
               [FILE] GoofishParser.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/parser/GoofishParser.java
-                Размер: 36266 байт
-                Дата изменения: 2026-02-02T18:57:14.488095511Z
+                Размер: 24513 байт
+                Дата изменения: 2026-02-04T21:51:35.861220465Z
                 Содержимое:
                 ----------------------------------------
-                package com.parser.parser;import com.parser.config.Config;import com.parser.model.Product;import com.parser.service.CookieService;import com.parser.util.HttpUtils;import org.apache.http.client.methods.HttpPost;import org.apache.http.entity.StringEntity;import org.apache.http.util.EntityUtils;import org.json.JSONArray;import org.json.JSONObject;import org.slf4j.Logger;import org.slf4j.LoggerFactory;import java.io.ByteArrayInputStream;import java.io.ByteArrayOutputStream;import java.nio.charset.StandardCharsets;import java.security.MessageDigest;import java.util.*;import java.util.regex.Matcher;import java.util.regex.Pattern;/** * Исправленный парсер для Goofish с правильным POST запросом и обработкой zstd */public class GoofishParser extends BaseParser {    private static final Logger logger = LoggerFactory.getLogger(GoofishParser.class);    private static final String SEARCH_ENDPOINT = "/h5/mtop.taobao.idlemtopsearch.pc.search/1.0/";    private static final String APP_KEY = "34839810";    private static final Pattern PUBLISHED_AGO_ZH = Pattern.compile("(\\d+)\\s*(分钟|小?时|天)前发布");    private static final Random random = new Random();    private static long lastRequestTime = 0;    public GoofishParser() {        super("goofish", "https://h5api.m.goofish.com");    }    @Override    protected String buildSearchUrl(String query, int page, int rows) {        // Для POST запроса URL формируется без параметра data        return buildApiUrl(query, page, rows);    }    /**     * Формирование URL API     */    private String buildApiUrl(String query, int page, int rows) {        try {            long timestamp = System.currentTimeMillis();            String token = getTokenFromCookies();            if (token.isEmpty()) {                logger.error("❌ Token is empty! Check cookies");                return "";            }            // Формируем data параметр для подписи            String dataStr = buildSearchData(query, page, rows);            String sign = generateSignature(token, timestamp, dataStr);            // Строим URL с параметрами как в реальном запросе            Map<String, String> params = new LinkedHashMap<>();            params.put("jsv", "2.7.2");            params.put("appKey", APP_KEY);            params.put("t", String.valueOf(timestamp));            params.put("sign", sign);            params.put("v", "1.0");            params.put("type", "originaljson");            params.put("accountSite", "xianyu");            params.put("dataType", "json");            params.put("timeout", "20000");            params.put("api", "mtop.taobao.idlemtopsearch.pc.search");            params.put("sessionOption", "AutoLoginOnly");            params.put("spm_cnt", "a21ybx.search.0.0");            params.put("spm_pre", "a21ybx.search.searchInput.0");            return HttpUtils.buildUrlWithParams(baseUrl + SEARCH_ENDPOINT, params);        } catch (Exception e) {            logger.error("Error building URL: {}", e.getMessage());            return "";        }    }    /**     * Формирование данных для поиска     */    private String buildSearchData(String query, int page, int rows) {        JSONObject data = new JSONObject();        data.put("pageNumber", page);        data.put("keyword", query);        // Настройки запроса: показываем самые новые товары первыми        data.put("fromFilter", true);        data.put("rowsPerPage", rows);        data.put("sortValue", "desc");        data.put("sortField", "create");        data.put("customDistance", "");        data.put("gps", "");        JSONObject propValueStr = new JSONObject();        propValueStr.put("searchFilter", "");        data.put("propValueStr", propValueStr);        data.put("customGps", "");        data.put("searchReqFromPage", "pcSearch");        data.put("extraFilterValue", "{}");        data.put("userPositionJson", "{}");        return data.toString();    }    /**     * Переопределяем выполнение запроса для использования POST и обработки zstd     */    @Override    protected String executeSearchRequest(String url, String query, int page, int rows) throws Exception {        // Формируем тело запроса        String dataStr = buildSearchData(query, page, rows);        String formData = "data=" + java.net.URLEncoder.encode(dataStr, "UTF-8");        logger.info("📤 POST запрос к: {}", url);        logger.debug("📝 Тело запроса: {}", formData);        // Создаем POST запрос        HttpPost request = new HttpPost(url);        // Устанавливаем заголовки как в реальном запросе        request.setHeader("User-Agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 YaBrowser/25.10.0.0 Safari/537.36");        request.setHeader("Content-Type", "application/x-www-form-urlencoded; charset=UTF-8");        request.setHeader("Accept", "application/json");        request.setHeader("Accept-Encoding", "gzip, deflate, br, zstd");        request.setHeader("Accept-Language", "ru,en;q=0.9");        request.setHeader("Origin", "https://www.goofish.com");        request.setHeader("Referer", "https://www.goofish.com/");        request.setHeader("Sec-Fetch-Dest", "empty");        request.setHeader("Sec-Fetch-Mode", "cors");        request.setHeader("Sec-Fetch-Site", "same-site");        request.setHeader("sec-ch-ua", "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"YaBrowser\";v=\"25.10\", \"Yowser\";v=\"2.5\", \"YaBrowserCorp\";v=\"140\"");        request.setHeader("sec-ch-ua-mobile", "?0");        request.setHeader("sec-ch-ua-platform", "\"macOS\"");        request.setHeader("x-accept-terminal", "pc");        // Добавляем куки        String domain = "h5api.m.goofish.com";        String cookieHeader = CookieService.getCookieHeader(domain);        if (cookieHeader != null && !cookieHeader.isEmpty()) {            request.setHeader("Cookie", cookieHeader);            logger.debug("✅ Добавлены куки: {} символов", cookieHeader.length());        } else {            logger.warn("⚠️ Куки пустые!");        }        // Устанавливаем тело запроса        request.setEntity(new StringEntity(formData, StandardCharsets.UTF_8));        // Выполняем запрос        try (var response = HttpUtils.getHttpClientInstance().execute(request)) {            int statusCode = response.getStatusLine().getStatusCode();            String contentType = response.getFirstHeader("Content-Type") != null ?                    response.getFirstHeader("Content-Type").getValue() : "unknown";            String contentEncoding = response.getFirstHeader("Content-Encoding") != null ?                    response.getFirstHeader("Content-Encoding").getValue() : "unknown";            logger.info("📥 Ответ: статус={}, content-type={}, content-encoding={}",                    statusCode, contentType, contentEncoding);            // Получаем сырые байты ответа            byte[] responseBytes = EntityUtils.toByteArray(response.getEntity());            String responseBody;            // Обрабатываем сжатие            if ("zstd".equalsIgnoreCase(contentEncoding)) {                logger.info("🔄 Распаковываем zstd сжатие...");                responseBody = decompressZstd(responseBytes);            } else if ("gzip".equalsIgnoreCase(contentEncoding) || "deflate".equalsIgnoreCase(contentEncoding)) {                // HttpClient обычно автоматически обрабатывает gzip/deflate                responseBody = new String(responseBytes, StandardCharsets.UTF_8);            } else {                // Без сжатия                responseBody = new String(responseBytes, StandardCharsets.UTF_8);            }            // Логируем заголовки для отладки            org.apache.http.Header[] headers = response.getAllHeaders();            logger.debug("📋 Заголовки ответа:");            for (org.apache.http.Header header : headers) {                if (header.getName().equalsIgnoreCase("Set-Cookie") ||                        header.getName().equalsIgnoreCase("Content-Type") ||                        header.getName().equalsIgnoreCase("Content-Encoding") ||                        header.getName().equalsIgnoreCase("X-EagleEye-Id")) {                    logger.debug("   {}: {}", header.getName(), header.getValue());                }            }            logger.debug("📄 Тело ответа (первые 500 символов): {}",                    responseBody.length() > 500 ? responseBody.substring(0, 500) + "..." : responseBody);            if (statusCode == 200) {                // Проверяем, это JSON или что-то другое                if (responseBody.trim().startsWith("{") || responseBody.trim().startsWith("[")) {                    logger.info("✅ Получен JSON ответ, длина: {} символов", responseBody.length());                    return responseBody;                } else {                    logger.error("❌ Ответ не JSON. Первые 200 символов: {}",                            responseBody.length() > 200 ? responseBody.substring(0, 200) : responseBody);                    // Проверяем, не получили ли мы HTML страницу с ошибкой                    if (responseBody.contains("<html") || responseBody.contains("<!DOCTYPE")) {                        logger.error("⚠️ Получена HTML страница вместо JSON. Возможно, куки недействительны.");                    } else if (responseBody.contains("被挤爆啦") || responseBody.contains("FAIL_SYS_ILLEGAL_ACCESS")) {                        logger.error("⚠️ API вернуло ошибку: {}",                                responseBody.length() > 100 ? responseBody.substring(0, 100) : responseBody);                    }                    throw new Exception("Ответ не в формате JSON: " + contentType);                }            } else {                logger.error("❌ HTTP ошибка {}: {}", statusCode,                        responseBody.length() > 200 ? responseBody.substring(0, 200) + "..." : responseBody);                throw new Exception("HTTP error: " + statusCode);            }        } catch (Exception e) {            logger.error("❌ Ошибка выполнения запроса: {}", e.getMessage());            throw e;        }    }    /**     * Распаковка zstd сжатых данных     */    private String decompressZstd(byte[] compressedData) {        try {            logger.debug("📦 Размер сжатых данных: {} байт", compressedData.length);            // Используем zstd-jni для распаковки            byte[] decompressed = com.github.luben.zstd.Zstd.decompress(compressedData, 10 * 1024 * 1024); // Макс 10MB            String result = new String(decompressed, StandardCharsets.UTF_8);            logger.debug("✅ Zstd успешно распакован");            logger.debug("📄 Размер распакованных данных: {} символов", result.length());            return result;        } catch (Exception e) {            logger.error("❌ Ошибка распаковки zstd: {}", e.getMessage());            // Пробуем прочитать как обычную строку            try {                String fallback = new String(compressedData, StandardCharsets.UTF_8);                logger.warn("⚠️ Используем fallback чтение как UTF-8");                return fallback;            } catch (Exception e2) {                return "Ошибка при обработке ответа: " + e.getMessage();            }        }    }    // Остальные методы остаются без изменений    @Override    protected List<Product> parseResponse(String response, String query) {        List<Product> products = new ArrayList<>();        if (response == null || response.isEmpty()) {            logger.warn("Empty response");            return products;        }        try {            JSONObject json = new JSONObject(response);            // Проверка наличия ошибок            if (json.has("ret")) {                String ret = json.optString("ret", "");                if (ret.contains("被挤爆啦") || ret.contains("RGV587_ERROR") ||                        ret.contains("FAIL_SYS_ILLEGAL_ACCESS")) {                    logger.error("API error: {}", ret);                    return products;                }            }            // Получаем данные            JSONObject data = json.optJSONObject("data");            if (data == null) {                logger.warn("No data in response");                return products;            }            // Извлекаем список товаров            JSONArray resultList = data.optJSONArray("resultList");            if (resultList == null || resultList.length() == 0) {                logger.debug("No items found in response");                return products;            }            logger.info("Found {} items", resultList.length());            for (int i = 0; i < resultList.length(); i++) {                try {                    JSONObject item = resultList.getJSONObject(i);                    Product product = parseProductItem(item, query);                    if (product != null && isValidProduct(product)) {                        products.add(product);                    }                } catch (Exception e) {                    logger.debug("Error parsing item {}: {}", i, e.getMessage());                }            }            logger.info("Successfully parsed {} products", products.size());        } catch (Exception e) {            logger.error("Error parsing response: {}", e.getMessage());            logger.debug("Response content (first 500 chars): {}",                    response.length() > 500 ? response.substring(0, 500) + "..." : response);        }        return products;    }    private Product parseProductItem(JSONObject item, String query) {        try {            JSONObject data = item.optJSONObject("data");            if (data == null) return null;            JSONObject itemObj = data.optJSONObject("item");            if (itemObj == null) return null;            JSONObject mainObj = itemObj.optJSONObject("main");            if (mainObj == null) return null;            JSONObject itemData = data.optJSONObject("itemData");            JSONObject exContent = mainObj.optJSONObject("exContent");            // Извлечение ID товара            String itemId = null;            if (itemData != null) itemId = itemData.optString("itemId", "");            if ((itemId == null || itemId.isEmpty()) && exContent != null) {                itemId = exContent.optString("itemId", "");            }            if (itemId == null || itemId.isEmpty()) return null;            Product product = new Product();            product.setId(itemId);            product.setSite("goofish");            product.setQuery(query);            // 🔴 ИСПРАВЛЕНИЕ: ПАРСИНГ НАЗВАНИЯ - только из title полей            String title = "";            // Приоритет 1: data.itemData.title            if (itemData != null) {                title = itemData.optString("title", "");            }            // Приоритет 2: main.exContent.title (если нет в itemData)            if ((title == null || title.isEmpty()) && exContent != null) {                title = exContent.optString("title", "");            }            // Приоритет 3: main.clickParam.args.subject            if ((title == null || title.isEmpty()) && mainObj != null) {                JSONObject clickParam = mainObj.optJSONObject("clickParam");                if (clickParam != null) {                    JSONObject args = clickParam.optJSONObject("args");                    if (args != null) {                        title = args.optString("subject", "");                    }                }            }            // 🔴 ФИЛЬТР: Убираем слишком длинные названия (вероятно описания)            if (title != null && title.length() > 150) {                title = title.substring(0, 147) + "...";            }            // Если название пустое, создаем информативное            if (title == null || title.isEmpty() || "No title".equals(title) || "null".equals(title)) {                title = "Товар #" + itemId + " (" + query + ")";            }            product.setTitle(title);            // Цена в юанях            double price = extractPrice(itemData, exContent);            product.setPrice(price);            // Возраст товара            long publishTime = extractPublishTime(mainObj, itemData, exContent);            int ageMinutes = calculateAge(publishTime);            Integer ageFromTags = extractAgeMinutesFromTags(exContent, mainObj);            if (ageFromTags != null) {                if (publishTime <= 0 || ageMinutes <= 0 || ageMinutes > 10080) {                    ageMinutes = ageFromTags;                } else {                    if (Math.abs(ageMinutes - ageFromTags) > 60) {                        ageMinutes = ageFromTags;                    }                }            }            product.setAgeMinutes(ageMinutes);            // Локация            String location = itemData != null ? itemData.optString("area", "") : "";            product.setLocation(location.isEmpty() ? "Не указано" : location);            // URL            product.setUrl("https://www.goofish.com/item?id=" + itemId);            // Изображения            List<String> images = extractImages(mainObj, itemObj, data);            product.setImages(images);            logger.debug("Parsed: {} ({}¥, {}min, {} images)",                    product.getShortTitle(), price, ageMinutes, images.size());            return product;        } catch (Exception e) {            logger.error("Error parsing product item: {}", e.getMessage());            return null;        }    }    private double extractPrice(JSONObject itemData, JSONObject exContent) {        if (itemData != null) {            Object priceObj = itemData.opt("price");            if (priceObj != null) return parsePrice(priceObj);        }        if (exContent != null) {            Object priceObj = exContent.opt("price");            if (priceObj != null) return parsePrice(priceObj);        }        return 0.0;    }    private double parsePrice(Object priceObj) {        if (priceObj instanceof String) {            return extractPrice((String) priceObj);        }        if (priceObj instanceof Number) {            return ((Number) priceObj).doubleValue();        }        if (priceObj instanceof JSONArray) {            JSONArray arr = (JSONArray) priceObj;            StringBuilder sb = new StringBuilder();            for (int i = 0; i < arr.length(); i++) {                JSONObject part = arr.optJSONObject(i);                if (part != null && "integer".equals(part.optString("type"))) {                    sb.append(part.optString("text"));                }            }            return extractPrice(sb.toString());        }        return 0.0;    }    public double extractPrice(String priceStr) {        if (priceStr == null || priceStr.isEmpty()) return 0.0;        try {            String clean = priceStr.replaceAll("[^\\d.,]", "").replace(',', '.');            return Double.parseDouble(clean);        } catch (NumberFormatException e) {            return 0.0;        }    }    private long extractPublishTime(JSONObject main, JSONObject itemData, JSONObject exContent) {        // Путь 1: args.publishTime        if (main != null) {            JSONObject clickParam = main.optJSONObject("clickParam");            if (clickParam != null) {                JSONObject args = clickParam.optJSONObject("args");                if (args != null && args.has("publishTime")) {                    Object time = args.opt("publishTime");                    if (time instanceof String) return Long.parseLong((String) time);                    if (time instanceof Number) return ((Number) time).longValue();                }            }        }        // Путь 2: itemData.publishTime        if (itemData != null && itemData.has("publishTime")) {            Object time = itemData.opt("publishTime");            if (time instanceof String) return Long.parseLong((String) time);            if (time instanceof Number) return ((Number) time).longValue();        }        return 0;    }    /**     * Пытается извлечь "возраст" из UI-меток в ответе (часто там есть строка вида "6小时前发布").     * Возвращает возраст в минутах или null, если не удалось.     */    private Integer extractAgeMinutesFromTags(JSONObject exContent, JSONObject mainObj) {        try {            // Путь 1: mainObj.clickParam.args.serviceUtParams (строка JSON с content)            if (mainObj != null) {                JSONObject clickParam = mainObj.optJSONObject("clickParam");                if (clickParam != null) {                    JSONObject args = clickParam.optJSONObject("args");                    if (args != null) {                        String serviceUtParams = args.optString("serviceUtParams", "");                        Integer parsed = parseAgeMinutesFromText(serviceUtParams);                        if (parsed != null) return parsed;                    }                }            }            // Путь 2: exContent.fishTags.r2.tagList[*].data.content            if (exContent != null) {                JSONObject fishTags = exContent.optJSONObject("fishTags");                if (fishTags != null) {                    JSONObject r2 = fishTags.optJSONObject("r2");                    if (r2 != null) {                        JSONArray tagList = r2.optJSONArray("tagList");                        if (tagList != null) {                            for (int i = 0; i < Math.min(5, tagList.length()); i++) {                                JSONObject tag = tagList.optJSONObject(i);                                if (tag == null) continue;                                JSONObject data = tag.optJSONObject("data");                                if (data == null) continue;                                String content = data.optString("content", "");                                Integer parsed = parseAgeMinutesFromText(content);                                if (parsed != null) return parsed;                            }                        }                    }                }            }        } catch (Exception ignored) {        }        return null;    }    private Integer parseAgeMinutesFromText(String text) {        if (text == null || text.isEmpty()) return null;        Matcher m = PUBLISHED_AGO_ZH.matcher(text);        if (!m.find()) return null;        int value;        try {            value = Integer.parseInt(m.group(1));        } catch (NumberFormatException e) {            return null;        }        String unit = m.group(2);        if (unit.contains("分钟")) return Math.max(1, value);        if (unit.contains("时")) return Math.max(1, value * 60);        if (unit.contains("天")) return Math.max(1, value * 24 * 60);        return null;    }    private int calculateAge(long publishTime) {        if (publishTime <= 0) return 0;        // Определяем формат времени (секунды или миллисекунды)        if (publishTime < 10000000000L) {            publishTime = publishTime * 1000;        }        long ageMs = System.currentTimeMillis() - publishTime;        int ageMinutes = (int) (ageMs / (1000 * 60));        return Math.max(1, Math.min(ageMinutes, 10080)); // 1 до 7 дней    }    private List<String> extractImages(JSONObject main, JSONObject itemObj, JSONObject data) {        List<String> images = new ArrayList<>();        // Путь 1: data.picUrl (главное фото)        if (data != null && data.has("picUrl")) {            String picUrl = data.optString("picUrl", "");            if (isValidImageUrl(picUrl)) {                images.add(picUrl);                logger.debug("✅ Найдено фото в data.picUrl");            }        }        // Путь 2: data.pics (массив фото)        if (data != null && data.has("pics")) {            JSONArray pics = data.optJSONArray("pics");            if (pics != null) {                for (int i = 0; i < Math.min(5, pics.length()); i++) {                    try {                        JSONObject pic = pics.optJSONObject(i);                        if (pic != null) {                            // Пробуем разные поля                            String url = pic.optString("picUrl", "");                            if (url.isEmpty()) {                                url = pic.optString("pic_url", "");                            }                            if (url.isEmpty()) {                                url = pic.optString("url", "");                            }                            if (isValidImageUrl(url) && !images.contains(url)) {                                images.add(url);                                logger.debug("✅ Найдено фото в data.pics[{}]", i);                            }                        }                    } catch (Exception e) {                        logger.debug("Error parsing pic at index {}: {}", i, e.getMessage());                    }                }            }        }        // Путь 3: itemObj.extra.picUrl (дополнительное фото)        if (itemObj != null) {            JSONObject extra = itemObj.optJSONObject("extra");            if (extra != null) {                String picUrl = extra.optString("picUrl", "");                if (picUrl.isEmpty()) {                    picUrl = extra.optString("pic_url", "");                }                if (isValidImageUrl(picUrl) && !images.contains(picUrl)) {                    images.add(picUrl);                    logger.debug("✅ Найдено фото в itemObj.extra.picUrl");                }            }        }        // Путь 4: main.exContent.picUrl (исходное фото)        if (main != null) {            JSONObject exContent = main.optJSONObject("exContent");            if (exContent != null) {                String picUrl = exContent.optString("picUrl", "");                if (picUrl.isEmpty()) {                    picUrl = exContent.optString("pic_url", "");                }                if (isValidImageUrl(picUrl) && !images.contains(picUrl)) {                    images.add(picUrl);                    logger.debug("✅ Найдено фото в main.exContent.picUrl");                }            }        }        // Путь 5: Прямые поля объекта (на случай если структура упрощена)        if (data != null) {            // Проверяем прямые поля в data            String directPic = data.optString("image", "");            if (directPic.isEmpty()) {                directPic = data.optString("img", "");            }            if (isValidImageUrl(directPic) && !images.contains(directPic)) {                images.add(directPic);                logger.debug("✅ Найдено фото в data.image");            }        }        if (images.isEmpty()) {            logger.debug("⚠️ Фотографии не найдены для товара");        } else {            logger.debug("📷 Найдено фотографий: {}", images.size());        }        return images;    }    private boolean isValidImageUrl(String url) {        if (url == null || url.isEmpty()) {            return false;        }        // Должно быть HTTPS или HTTP        if (!url.startsWith("http://") && !url.startsWith("https://")) {            return false;        }        // Проверяем расширение файла        String lowerUrl = url.toLowerCase();        String[] validExtensions = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".heic"};        boolean hasValidExtension = false;        for (String ext : validExtensions) {            if (lowerUrl.contains(ext)) {                hasValidExtension = true;                break;            }        }        // Если нет расширения - может быть OK (CDN с query parameters)        if (!hasValidExtension && (lowerUrl.contains("alicdn") || lowerUrl.contains("taobaocdn"))) {            return true;        }        return hasValidExtension;    }    private boolean isValidProduct(Product product) {        return product.getId() != null && !product.getId().isEmpty() &&                product.getTitle() != null && !product.getTitle().isEmpty() &&                product.getUrl() != null && !product.getUrl().isEmpty();    }    private String getTokenFromCookies() {        try {            String cookies = CookieService.getCookieHeader("h5api.m.goofish.com");            if (cookies == null || cookies.isEmpty()) return "";            String[] pairs = cookies.split("; ");            for (String pair : pairs) {                if (pair.startsWith("_m_h5_tk=")) {                    String mh5tk = pair.substring(9);                    if (mh5tk.contains("_")) {                        return mh5tk.split("_")[0];                    }                }            }        } catch (Exception e) {            logger.warn("Error getting token: {}", e.getMessage());        }        return "";    }    private String generateSignature(String token, long timestamp, String data) {        try {            String signString = token + "&" + timestamp + "&" + APP_KEY + "&" + data;            MessageDigest md = MessageDigest.getInstance("MD5");            byte[] hash = md.digest(signString.getBytes(StandardCharsets.UTF_8));            StringBuilder hex = new StringBuilder();            for (byte b : hash) {                String h = Integer.toHexString(0xff & b);                if (h.length() == 1) hex.append('0');                hex.append(h);            }            return hex.toString();        } catch (Exception e) {            logger.error("Error generating signature: {}", e.getMessage());            return "";        }    }    /**     * Переопределяем метод search для использования POST запросов     */    @Override    public List<Product> search(String query, int maxPages, int rowsPerPage, int maxAgeMinutes) {        List<Product> allProducts = new ArrayList<>();        logger.info("Starting search: site={}, query='{}', pages={}, rows={}, maxAge={}min",                siteName, query, maxPages, rowsPerPage, maxAgeMinutes);        for (int page = 1; page <= maxPages; page++) {            if (Thread.currentThread().isInterrupted()) break;            try {                // Формируем URL для API                String url = buildSearchUrl(query, page, rowsPerPage);                if (url.isEmpty()) {                    logger.error("Failed to build URL for page {}", page);                    break;                }                // Выполняем POST запрос                String response = executeSearchRequest(url, query, page, rowsPerPage);                totalRequests++;                // Парсим ответ                List<Product> products = parseResponse(response, query);                if (products.isEmpty()) {                    logger.debug("No products on page {}", page);                    break;                }                // Фильтруем по возрасту                List<Product> filtered = new ArrayList<>();                for (Product p : products) {                    if (p.getAgeMinutes() <= maxAgeMinutes) {                        filtered.add(p);                    }                }                allProducts.addAll(filtered);                logger.info("Page {}: found {} products ({} after age filter)",                        page, products.size(), filtered.size());                // Диагностика: если возрастной фильтр режет слишком много, показываем пару примеров (INFO),                // чтобы было понятно, почему “на сайте сегодняшние, а у нас их мало”.                if (products.size() > 0 && filtered.size() < products.size()) {                    int removed = products.size() - filtered.size();                    if (filtered.isEmpty() || removed >= Math.max(5, products.size() / 2)) {                        StringBuilder dbg = new StringBuilder();                        dbg.append("Age filter removed ").append(removed)                                .append(" of ").append(products.size())                                .append(" (maxAgeMinutes=").append(maxAgeMinutes).append("). Examples: ");                        int shown = 0;                        for (Product p : products) {                            if (p.getAgeMinutes() > maxAgeMinutes) {                                dbg.append(p.getId()).append("(age=").append(p.getAgeMinutes()).append("m)");                                shown++;                                if (shown >= 5) break;                                dbg.append(", ");                            }                        }                        logger.info(dbg.toString());                    }                }                // Останавливаемся только если API реально вернуло меньше rowsPerPage.                // Иначе можем преждевременно остановиться из-за возрастного фильтра и не добрать товары.                if (products.size() < rowsPerPage) break;                // Задержка между запросами                int delay = getRequestDelay();                if (delay > 0 && page < maxPages) {                    Thread.sleep(delay);                }            } catch (Exception e) {                failedRequests++;                logger.error("Error on page {}: {}", page, e.getMessage());                if (shouldStopOnError(e)) break;                try {                    Thread.sleep(3000);                } catch (InterruptedException ie) {                    Thread.currentThread().interrupt();                    break;                }            }        }        logger.info("Search completed: found {} products in {} requests",                allProducts.size(), totalRequests);        return allProducts;    }}
+                package com.parser.parser;import com.parser.config.Config;import com.parser.model.Product;import com.parser.service.CookieService;import com.parser.util.HttpUtils;import org.apache.http.client.methods.HttpPost;import org.apache.http.entity.StringEntity;import org.apache.http.util.EntityUtils;import org.json.JSONArray;import org.json.JSONObject;import java.io.ByteArrayInputStream;import java.io.ByteArrayOutputStream;import java.nio.charset.StandardCharsets;import java.security.MessageDigest;import java.util.*;import java.util.regex.Matcher;import java.util.regex.Pattern;public class GoofishParser extends BaseParser {    private static final String SEARCH_ENDPOINT = "/h5/mtop.taobao.idlemtopsearch.pc.search/1.0/";    private static final String APP_KEY = "34839810";    private static final Pattern PUBLISHED_AGO_ZH = Pattern.compile("(\\d+)\\s*(分钟|小?时|天)前发布");    private static final Random random = new Random();    // Список User-Agent для ротации    private static final String[] USER_AGENTS = {            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",            "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/121.0",            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",            "Mozilla/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/15E148 Safari/604.1",            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 YaBrowser/25.10.0.0 Safari/537.36"    };    public GoofishParser() {        super("goofish", "https://h5api.m.goofish.com");    }    @Override    protected String buildSearchUrl(String query, int page, int rows) {        return buildApiUrl(query, page, rows);    }    private String buildApiUrl(String query, int page, int rows) {        try {            long timestamp = System.currentTimeMillis();            String token = getTokenFromCookies();            if (token.isEmpty()) {                return "";            }            String dataStr = buildSearchData(query, page, rows);            String sign = generateSignature(token, timestamp, dataStr);            Map<String, String> params = new LinkedHashMap<>();            params.put("jsv", "2.7.2");            params.put("appKey", APP_KEY);            params.put("t", String.valueOf(timestamp));            params.put("sign", sign);            params.put("v", "1.0");            params.put("type", "originaljson");            params.put("accountSite", "xianyu");            params.put("dataType", "json");            params.put("timeout", "20000");            params.put("api", "mtop.taobao.idlemtopsearch.pc.search");            params.put("sessionOption", "AutoLoginOnly");            params.put("spm_cnt", "a21ybx.search.0.0");            params.put("spm_pre", "a21ybx.search.searchInput.0");            return HttpUtils.buildUrlWithParams(baseUrl + SEARCH_ENDPOINT, params);        } catch (Exception e) {            return "";        }    }    private String buildSearchData(String query, int page, int rows) {        JSONObject data = new JSONObject();        data.put("pageNumber", page);        data.put("keyword", query);        data.put("fromFilter", true);        data.put("rowsPerPage", rows);        data.put("sortValue", "desc");        data.put("sortField", "create");        data.put("customDistance", "");        data.put("gps", "");        JSONObject propValueStr = new JSONObject();        propValueStr.put("searchFilter", "");        data.put("propValueStr", propValueStr);        data.put("customGps", "");        data.put("searchReqFromPage", "pcSearch");        data.put("extraFilterValue", "{}");        data.put("userPositionJson", "{}");        return data.toString();    }    @Override    protected String executeSearchRequest(String url, String query, int page, int rows) throws Exception {        String dataStr = buildSearchData(query, page, rows);        String formData = "data=" + java.net.URLEncoder.encode(dataStr, "UTF-8");        HttpPost request = new HttpPost(url);        // Ротация User-Agent        String userAgent = USER_AGENTS[random.nextInt(USER_AGENTS.length)];        request.setHeader("User-Agent", userAgent);        request.setHeader("Content-Type", "application/x-www-form-urlencoded; charset=UTF-8");        request.setHeader("Accept", "application/json");        request.setHeader("Accept-Encoding", "gzip, deflate, br, zstd");        request.setHeader("Accept-Language", "ru,en;q=0.9");        request.setHeader("Origin", "https://www.goofish.com");        request.setHeader("Referer", "https://www.goofish.com/");        request.setHeader("Sec-Fetch-Dest", "empty");        request.setHeader("Sec-Fetch-Mode", "cors");        request.setHeader("Sec-Fetch-Site", "same-site");        String domain = "h5api.m.goofish.com";        String cookieHeader = CookieService.getCookieHeader(domain);        if (cookieHeader != null && !cookieHeader.isEmpty()) {            request.setHeader("Cookie", cookieHeader);        }        request.setEntity(new StringEntity(formData, StandardCharsets.UTF_8));        try (var response = HttpUtils.getHttpClientInstance().execute(request)) {            int statusCode = response.getStatusLine().getStatusCode();            String contentType = response.getFirstHeader("Content-Type") != null ?                    response.getFirstHeader("Content-Type").getValue() : "unknown";            String contentEncoding = response.getFirstHeader("Content-Encoding") != null ?                    response.getFirstHeader("Content-Encoding").getValue() : "unknown";            byte[] responseBytes = EntityUtils.toByteArray(response.getEntity());            String responseBody;            if ("zstd".equalsIgnoreCase(contentEncoding)) {                responseBody = decompressZstd(responseBytes);            } else if ("gzip".equalsIgnoreCase(contentEncoding) || "deflate".equalsIgnoreCase(contentEncoding)) {                responseBody = new String(responseBytes, StandardCharsets.UTF_8);            } else {                responseBody = new String(responseBytes, StandardCharsets.UTF_8);            }            if (statusCode == 200) {                if (responseBody.trim().startsWith("{") || responseBody.trim().startsWith("[")) {                    return responseBody;                } else {                    throw new Exception("Ответ не в формате JSON: " + contentType);                }            } else {                throw new Exception("HTTP error: " + statusCode);            }        } catch (Exception e) {            throw e;        }    }    private String decompressZstd(byte[] compressedData) {        try {            byte[] decompressed = com.github.luben.zstd.Zstd.decompress(compressedData, 10 * 1024 * 1024);            return new String(decompressed, StandardCharsets.UTF_8);        } catch (Exception e) {            try {                String fallback = new String(compressedData, StandardCharsets.UTF_8);                return fallback;            } catch (Exception e2) {                return "Ошибка при обработке ответа: " + e.getMessage();            }        }    }    @Override    protected List<Product> parseResponse(String response, String query) {        List<Product> products = new ArrayList<>();        if (response == null || response.isEmpty()) {            return products;        }        try {            JSONObject json = new JSONObject(response);            if (json.has("ret")) {                String ret = json.optString("ret", "");                if (ret.contains("被挤爆啦") || ret.contains("RGV587_ERROR") ||                        ret.contains("FAIL_SYS_ILLEGAL_ACCESS")) {                    return products;                }            }            JSONObject data = json.optJSONObject("data");            if (data == null) {                return products;            }            JSONArray resultList = data.optJSONArray("resultList");            if (resultList == null || resultList.length() == 0) {                return products;            }            for (int i = 0; i < resultList.length(); i++) {                try {                    JSONObject item = resultList.getJSONObject(i);                    Product product = parseProductItem(item, query);                    if (product != null && isValidProduct(product)) {                        products.add(product);                    }                } catch (Exception e) {                    // Не логируем ошибки парсинга отдельных товаров                }            }        } catch (Exception e) {            // Не логируем ошибки парсинга        }        return products;    }    private Product parseProductItem(JSONObject item, String query) {        try {            JSONObject data = item.optJSONObject("data");            if (data == null) return null;            JSONObject itemObj = data.optJSONObject("item");            if (itemObj == null) return null;            JSONObject mainObj = itemObj.optJSONObject("main");            if (mainObj == null) return null;            JSONObject itemData = data.optJSONObject("itemData");            JSONObject exContent = mainObj.optJSONObject("exContent");            String itemId = null;            if (itemData != null) itemId = itemData.optString("itemId", "");            if ((itemId == null || itemId.isEmpty()) && exContent != null) {                itemId = exContent.optString("itemId", "");            }            if (itemId == null || itemId.isEmpty()) return null;            Product product = new Product();            product.setId(itemId);            product.setSite("goofish");            product.setQuery(query);            String title = "";            if (itemData != null) {                title = itemData.optString("title", "");            }            if ((title == null || title.isEmpty()) && exContent != null) {                title = exContent.optString("title", "");            }            if ((title == null || title.isEmpty()) && mainObj != null) {                JSONObject clickParam = mainObj.optJSONObject("clickParam");                if (clickParam != null) {                    JSONObject args = clickParam.optJSONObject("args");                    if (args != null) {                        title = args.optString("subject", "");                    }                }            }            if (title != null && title.length() > 150) {                title = title.substring(0, 147) + "...";            }            if (title == null || title.isEmpty() || "No title".equals(title) || "null".equals(title)) {                title = "Товар #" + itemId + " (" + query + ")";            }            product.setTitle(title);            double price = extractPrice(itemData, exContent);            product.setPrice(price);            long publishTime = extractPublishTime(mainObj, itemData, exContent);            int ageMinutes = calculateAge(publishTime);            Integer ageFromTags = extractAgeMinutesFromTags(exContent, mainObj);            if (ageFromTags != null) {                if (publishTime <= 0 || ageMinutes <= 0 || ageMinutes > 10080) {                    ageMinutes = ageFromTags;                } else {                    if (Math.abs(ageMinutes - ageFromTags) > 60) {                        ageMinutes = ageFromTags;                    }                }            }            product.setAgeMinutes(ageMinutes);            String location = itemData != null ? itemData.optString("area", "") : "";            product.setLocation(location.isEmpty() ? "Не указано" : location);            product.setUrl("https://www.goofish.com/item?id=" + itemId);            List<String> images = extractImages(mainObj, itemObj, data);            product.setImages(images);            return product;        } catch (Exception e) {            return null;        }    }    private double extractPrice(JSONObject itemData, JSONObject exContent) {        if (itemData != null) {            Object priceObj = itemData.opt("price");            if (priceObj != null) return parsePrice(priceObj);        }        if (exContent != null) {            Object priceObj = exContent.opt("price");            if (priceObj != null) return parsePrice(priceObj);        }        return 0.0;    }    private double parsePrice(Object priceObj) {        if (priceObj instanceof String) {            return extractPrice((String) priceObj);        }        if (priceObj instanceof Number) {            return ((Number) priceObj).doubleValue();        }        if (priceObj instanceof JSONArray) {            JSONArray arr = (JSONArray) priceObj;            StringBuilder sb = new StringBuilder();            for (int i = 0; i < arr.length(); i++) {                JSONObject part = arr.optJSONObject(i);                if (part != null && "integer".equals(part.optString("type"))) {                    sb.append(part.optString("text"));                }            }            return extractPrice(sb.toString());        }        return 0.0;    }    public double extractPrice(String priceStr) {        if (priceStr == null || priceStr.isEmpty()) return 0.0;        try {            String clean = priceStr.replaceAll("[^\\d.,]", "").replace(',', '.');            return Double.parseDouble(clean);        } catch (NumberFormatException e) {            return 0.0;        }    }    private long extractPublishTime(JSONObject main, JSONObject itemData, JSONObject exContent) {        if (main != null) {            JSONObject clickParam = main.optJSONObject("clickParam");            if (clickParam != null) {                JSONObject args = clickParam.optJSONObject("args");                if (args != null && args.has("publishTime")) {                    Object time = args.opt("publishTime");                    if (time instanceof String) return Long.parseLong((String) time);                    if (time instanceof Number) return ((Number) time).longValue();                }            }        }        if (itemData != null && itemData.has("publishTime")) {            Object time = itemData.opt("publishTime");            if (time instanceof String) return Long.parseLong((String) time);            if (time instanceof Number) return ((Number) time).longValue();        }        return 0;    }    private Integer extractAgeMinutesFromTags(JSONObject exContent, JSONObject mainObj) {        try {            if (mainObj != null) {                JSONObject clickParam = mainObj.optJSONObject("clickParam");                if (clickParam != null) {                    JSONObject args = clickParam.optJSONObject("args");                    if (args != null) {                        String serviceUtParams = args.optString("serviceUtParams", "");                        Integer parsed = parseAgeMinutesFromText(serviceUtParams);                        if (parsed != null) return parsed;                    }                }            }            if (exContent != null) {                JSONObject fishTags = exContent.optJSONObject("fishTags");                if (fishTags != null) {                    JSONObject r2 = fishTags.optJSONObject("r2");                    if (r2 != null) {                        JSONArray tagList = r2.optJSONArray("tagList");                        if (tagList != null) {                            for (int i = 0; i < Math.min(5, tagList.length()); i++) {                                JSONObject tag = tagList.optJSONObject(i);                                if (tag == null) continue;                                JSONObject data = tag.optJSONObject("data");                                if (data == null) continue;                                String content = data.optString("content", "");                                Integer parsed = parseAgeMinutesFromText(content);                                if (parsed != null) return parsed;                            }                        }                    }                }            }        } catch (Exception ignored) {        }        return null;    }    private Integer parseAgeMinutesFromText(String text) {        if (text == null || text.isEmpty()) return null;        Matcher m = PUBLISHED_AGO_ZH.matcher(text);        if (!m.find()) return null;        int value;        try {            value = Integer.parseInt(m.group(1));        } catch (NumberFormatException e) {            return null;        }        String unit = m.group(2);        if (unit.contains("分钟")) return Math.max(1, value);        if (unit.contains("时")) return Math.max(1, value * 60);        if (unit.contains("天")) return Math.max(1, value * 24 * 60);        return null;    }    private int calculateAge(long publishTime) {        if (publishTime <= 0) return 0;        if (publishTime < 10000000000L) {            publishTime = publishTime * 1000;        }        long ageMs = System.currentTimeMillis() - publishTime;        int ageMinutes = (int) (ageMs / (1000 * 60));        return Math.max(1, Math.min(ageMinutes, 10080));    }    private List<String> extractImages(JSONObject main, JSONObject itemObj, JSONObject data) {        List<String> images = new ArrayList<>();        if (data != null && data.has("picUrl")) {            String picUrl = data.optString("picUrl", "");            if (isValidImageUrl(picUrl)) {                images.add(picUrl);            }        }        if (data != null && data.has("pics")) {            JSONArray pics = data.optJSONArray("pics");            if (pics != null) {                for (int i = 0; i < Math.min(5, pics.length()); i++) {                    try {                        JSONObject pic = pics.optJSONObject(i);                        if (pic != null) {                            String url = pic.optString("picUrl", "");                            if (url.isEmpty()) {                                url = pic.optString("pic_url", "");                            }                            if (url.isEmpty()) {                                url = pic.optString("url", "");                            }                            if (isValidImageUrl(url) && !images.contains(url)) {                                images.add(url);                            }                        }                    } catch (Exception e) {                    }                }            }        }        if (itemObj != null) {            JSONObject extra = itemObj.optJSONObject("extra");            if (extra != null) {                String picUrl = extra.optString("picUrl", "");                if (picUrl.isEmpty()) {                    picUrl = extra.optString("pic_url", "");                }                if (isValidImageUrl(picUrl) && !images.contains(picUrl)) {                    images.add(picUrl);                }            }        }        if (main != null) {            JSONObject exContent = main.optJSONObject("exContent");            if (exContent != null) {                String picUrl = exContent.optString("picUrl", "");                if (picUrl.isEmpty()) {                    picUrl = exContent.optString("pic_url", "");                }                if (isValidImageUrl(picUrl) && !images.contains(picUrl)) {                    images.add(picUrl);                }            }        }        if (data != null) {            String directPic = data.optString("image", "");            if (directPic.isEmpty()) {                directPic = data.optString("img", "");            }            if (isValidImageUrl(directPic) && !images.contains(directPic)) {                images.add(directPic);            }        }        return images;    }    private boolean isValidImageUrl(String url) {        if (url == null || url.isEmpty()) {            return false;        }        if (!url.startsWith("http://") && !url.startsWith("https://")) {            return false;        }        String lowerUrl = url.toLowerCase();        String[] validExtensions = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".heic"};        boolean hasValidExtension = false;        for (String ext : validExtensions) {            if (lowerUrl.contains(ext)) {                hasValidExtension = true;                break;            }        }        if (!hasValidExtension && (lowerUrl.contains("alicdn") || lowerUrl.contains("taobaocdn"))) {            return true;        }        return hasValidExtension;    }    private boolean isValidProduct(Product product) {        return product.getId() != null && !product.getId().isEmpty() &&                product.getTitle() != null && !product.getTitle().isEmpty() &&                product.getUrl() != null && !product.getUrl().isEmpty();    }    private String getTokenFromCookies() {        try {            String cookies = CookieService.getCookieHeader("h5api.m.goofish.com");            if (cookies == null || cookies.isEmpty()) return "";            String[] pairs = cookies.split("; ");            for (String pair : pairs) {                if (pair.startsWith("_m_h5_tk=")) {                    String mh5tk = pair.substring(9);                    if (mh5tk.contains("_")) {                        return mh5tk.split("_")[0];                    }                }            }        } catch (Exception e) {        }        return "";    }    private String generateSignature(String token, long timestamp, String data) {        try {            String signString = token + "&" + timestamp + "&" + APP_KEY + "&" + data;            MessageDigest md = MessageDigest.getInstance("MD5");            byte[] hash = md.digest(signString.getBytes(StandardCharsets.UTF_8));            StringBuilder hex = new StringBuilder();            for (byte b : hash) {                String h = Integer.toHexString(0xff & b);                if (h.length() == 1) hex.append('0');                hex.append(h);            }            return hex.toString();        } catch (Exception e) {            return "";        }    }    @Override    public List<Product> search(String query, int maxPages, int rowsPerPage, int maxAgeMinutes) {        List<Product> allProducts = new ArrayList<>();        for (int page = 1; page <= maxPages; page++) {            if (Thread.currentThread().isInterrupted()) break;            try {                String url = buildSearchUrl(query, page, rowsPerPage);                if (url.isEmpty()) {                    break;                }                String response = executeSearchRequest(url, query, page, rowsPerPage);                totalRequests++;                List<Product> products = parseResponse(response, query);                if (products.isEmpty()) {                    break;                }                List<Product> filtered = new ArrayList<>();                for (Product p : products) {                    if (p.getAgeMinutes() <= maxAgeMinutes) {                        filtered.add(p);                    }                }                allProducts.addAll(filtered);                if (products.size() < rowsPerPage) break;                int delay = getRequestDelay();                if (delay > 0 && page < maxPages) {                    Thread.sleep(delay);                }            } catch (Exception e) {                failedRequests++;                if (shouldStopOnError(e)) break;                try {                    Thread.sleep(3000);                } catch (InterruptedException ie) {                    Thread.currentThread().interrupt();                    break;                }            }        }        return allProducts;    }}
                 ----------------------------------------
 
               [FILE] ParserFactory.java
@@ -4020,7 +4456,7 @@
               [FILE] UserSentProductsManager.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/storage/UserSentProductsManager.java
                 Размер: 2296 байт
-                Дата изменения: 2026-02-02T18:59:15.82722707Z
+                Дата изменения: 2026-02-04T21:48:00.477844489Z
                 Содержимое:
                 ----------------------------------------
                 package com.parser.storage;
@@ -5539,7 +5975,7 @@
             [FILE] Main.java
               Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/Main.java
               Размер: 7349 байт
-              Дата изменения: 2026-02-02T19:10:39.229655534Z
+              Дата изменения: 2026-02-04T21:48:00.47492712Z
               Содержимое:
               ----------------------------------------
               package com.parser;
@@ -6345,7 +6781,7 @@
               [FILE] CookieService.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/service/CookieService.java
                 Размер: 21666 байт
-                Дата изменения: 2026-02-03T14:49:44.888301884Z
+                Дата изменения: 2026-02-04T21:51:35.86152084Z
                 Содержимое:
                 ----------------------------------------
                 package com.parser.service;
@@ -7084,7 +7520,7 @@
               [FILE] SeleniumCookieFetcher.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/service/SeleniumCookieFetcher.java
                 Размер: 15039 байт
-                Дата изменения: 2026-02-03T14:47:59.464383859Z
+                Дата изменения: 2026-02-04T21:51:35.861892714Z
                 Содержимое:
                 ----------------------------------------
                 package com.parser.service;
@@ -7440,7 +7876,7 @@
               [FILE] AutoCleanupService.java
                 Путь: /Users/yanmore/IdeaProjects/multiParser/src/main/java/com/parser/service/AutoCleanupService.java
                 Размер: 3452 байт
-                Дата изменения: 2026-02-02T18:59:36.569379479Z
+                Дата изменения: 2026-02-04T21:48:00.476327659Z
                 Содержимое:
                 ----------------------------------------
                 package com.parser.service;

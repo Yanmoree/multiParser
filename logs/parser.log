@@ -87,3 +87,204 @@
 2026-02-05 00:43:34.828 [Thread-7] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки остановлен
 2026-02-05 00:43:34.829 [Thread-7] INFO  com.parser.service.CookieService - 🛑 CookieService остановлен
 2026-02-05 00:43:34.829 [Thread-7] INFO  com.parser.Main - ✅ Shutdown complete
+2026-02-09 16:26:29.412 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:26:29.412 [main] INFO  com.parser.Main - Product Parser with Real-Time Cookies
+2026-02-09 16:26:29.412 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:26:29.413 [main] INFO  com.parser.config.Config - Loaded configuration from resources
+2026-02-09 16:26:29.413 [main] INFO  com.parser.Main - ✅ Configuration:
+2026-02-09 16:26:29.413 [main] INFO  com.parser.Main -    Token: 8210058948...
+2026-02-09 16:26:29.414 [main] INFO  com.parser.Main -    Username: @goofishparse_bot
+2026-02-09 16:26:29.414 [main] INFO  com.parser.Main -    Admin ID: 1080595280
+2026-02-09 16:26:29.415 [main] INFO  com.parser.Main - ✅ Data directory ready
+2026-02-09 16:26:29.416 [main] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки запущен
+2026-02-09 16:26:29.416 [main] INFO  com.parser.Main - ✅ Auto cleanup service started
+2026-02-09 16:26:29.416 [main] INFO  com.parser.Main - 🍪 Инициализация системы cookies...
+2026-02-09 16:26:29.416 [main] INFO  com.parser.service.CookieService - 🍪 Инициализация CookieService...
+2026-02-09 16:26:29.433 [main] WARN  com.parser.service.CookieService - ⚠️ Chrome не найден на сервере. Будет использоваться только файловый кэш.
+2026-02-09 16:26:29.439 [main] INFO  com.parser.service.CookieService - ✅ Chromedriver найден на сервере
+2026-02-09 16:26:29.439 [main] INFO  com.parser.service.CookieService - ✅ Автообновление настроено: каждые 60 минут
+2026-02-09 16:26:29.439 [main] INFO  com.parser.service.CookieService - 🔄 Предварительная загрузка cookies...
+2026-02-09 16:26:29.439 [main] INFO  com.parser.service.CookieService - 🔄 Получение свежих cookies для www.goofish.com
+2026-02-09 16:26:29.440 [main] INFO  com.parser.config.CookieConfig - Loaded cookies from external file: cookies.properties
+2026-02-09 16:26:29.442 [main] INFO  c.p.service.SeleniumCookieFetcher - 🔄 Запуск Selenium для получения cookies Goofish
+2026-02-09 16:26:33.746 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ ChromeDriver настроен
+2026-02-09 16:26:33.749 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Режим: Headless (серверный)
+2026-02-09 16:26:36.194 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Браузер запущен
+2026-02-09 16:26:36.195 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Переход на: https://www.goofish.com
+2026-02-09 16:26:49.074 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Страница успешно загружена (попытка 1)
+2026-02-09 16:26:49.075 [main] INFO  c.p.service.SeleniumCookieFetcher - ⏳ Ожидание генерации cookies (10 секунд)...
+2026-02-09 16:27:01.113 [main] INFO  c.p.service.SeleniumCookieFetcher - 🍪 Получение cookies...
+2026-02-09 16:27:01.147 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Результаты получения cookies:
+2026-02-09 16:27:01.147 [main] INFO  c.p.service.SeleniumCookieFetcher - 📦 Всего cookies: 10
+2026-02-09 16:27:01.147 [main] INFO  c.p.service.SeleniumCookieFetcher - 🎯 Ключевые cookies:
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    _m_h5_tk                 : 6c2ce5726beec5618fe1812a7bc0e7ee_1770653680078
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    _m_h5_tk_enc             : f129a3781dbbb29b0f99744dfd017242
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    _samesite_flag_          : true
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    _tb_token_               : e8b67be3679e6
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    cna                      : kM4QIjhI8DsCAcJXLfNjCy5Z
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    cookie2                  : 183819e06ac0b05742992b47cb1dbf8e
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    mtop_partitioned_detect  : 1
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    t                        : 43c33fda31a93819e1f8d32105178ddb
+2026-02-09 16:27:01.148 [main] INFO  c.p.service.SeleniumCookieFetcher -    tfstk                    : gjZEUDm8i0V6NMC03-mP0TDavumKP05jxuGSE82odXcnVwh...
+2026-02-09 16:27:01.149 [main] INFO  c.p.service.SeleniumCookieFetcher -    xlly_s                   : 1
+2026-02-09 16:27:01.325 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Браузер закрыт
+2026-02-09 16:27:01.326 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Анализ _m_h5_tk:
+2026-02-09 16:27:01.326 [main] INFO  c.p.service.SeleniumCookieFetcher -    Токен: 6c2ce5726beec5618...
+2026-02-09 16:27:01.326 [main] INFO  c.p.service.SeleniumCookieFetcher -    Время: 1770653680078
+2026-02-09 16:27:01.326 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Валидация cookies: ✅ УСПЕХ (найдено 3/3 ключевых)
+2026-02-09 16:27:01.327 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: www.goofish.com
+2026-02-09 16:27:01.327 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: h5api.m.goofish.com
+2026-02-09 16:27:01.327 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: m.goofish.com
+2026-02-09 16:27:01.327 [main] INFO  com.parser.service.CookieService - 💾 Cookies сохранены в: cookies.properties
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService - ✅ Получены свежие cookies, 10 элементов
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService - ✅ CookieService инициализирован
+2026-02-09 16:27:01.328 [main] INFO  com.parser.Main - 🧪 Проверка cookies перед запуском...
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService - 🧪 Тестирование cookies (попытка 1/3)...
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService - ✅ Cookies доступны, длина: 656 символов
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService - 📊 Ключевые cookies:
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService -    ✅ _m_h5_tk: 6c2ce5726beec5618fe1812a7bc...
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService -    ✅ _tb_token_: e8b67be3679e6
+2026-02-09 16:27:01.328 [main] INFO  com.parser.service.CookieService -    ✅ cna: kM4QIjhI8DsCAcJXLfNjCy5Z
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService -    ✅ cookie2: 183819e06ac0b05742992b47cb1...
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService -    ✅ t: 43c33fda31a93819e1f8d321051...
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService - 📊 Анализ _m_h5_tk:
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService -    Токен: 6c2ce5726beec5618...
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService -    Время: 1770653680078
+2026-02-09 16:27:01.329 [main] INFO  com.parser.service.CookieService - 📊 Итог тестирования: ✅ УСПЕХ (найдено 5/5 ключевых cookies)
+2026-02-09 16:27:01.329 [main] INFO  com.parser.Main - ✅ Cookies работают корректно
+2026-02-09 16:27:01.330 [main] INFO  com.parser.Main - ✅ ThreadManager initialized
+2026-02-09 16:27:01.330 [main] INFO  com.parser.Main - 🤖 Initializing Telegram bot...
+2026-02-09 16:27:01.424 [main] INFO  c.parser.telegram.TelegramBotService - TelegramBotService initialized
+2026-02-09 16:27:01.424 [main] INFO  c.p.t.TelegramNotificationService - TelegramNotificationService initialized with bot instance
+2026-02-09 16:27:06.745 [main] INFO  c.parser.telegram.TelegramBotService - ✅ User command menu configured
+2026-02-09 16:27:06.978 [main] INFO  c.parser.telegram.TelegramBotService - ✅ Admin command menu configured for 1080595280
+2026-02-09 16:27:06.979 [main] INFO  com.parser.Main - ✅ Telegram bot registered and running
+2026-02-09 16:27:06.979 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:27:06.979 [main] INFO  com.parser.Main - ✅ Application started successfully!
+2026-02-09 16:27:06.979 [main] INFO  com.parser.Main - 👑 Admin ID: 1080595280
+2026-02-09 16:27:06.979 [main] INFO  com.parser.Main - 🍪 Dynamic cookies: true
+2026-02-09 16:27:06.986 [main] INFO  com.parser.storage.WhitelistManager - Loading whitelist from whitelist.txt. Found 8 lines
+2026-02-09 16:27:06.986 [main] INFO  com.parser.storage.WhitelistManager - ✅ Loaded 5 users from whitelist
+2026-02-09 16:27:06.986 [main] INFO  com.parser.Main - 📋 Users: 5
+2026-02-09 16:27:06.986 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:27:06.986 [main] INFO  com.parser.Main - ⏳ Application is running...
+2026-02-09 16:28:06.811 [Thread-7] INFO  com.parser.Main - 🛑 Получен сигнал завершения...
+2026-02-09 16:28:06.814 [Thread-7] INFO  com.parser.Main - 🛑 Shutting down...
+2026-02-09 16:28:06.816 [Thread-7] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки остановлен
+2026-02-09 16:28:06.816 [Thread-7] INFO  com.parser.service.CookieService - 🛑 CookieService остановлен
+2026-02-09 16:28:06.816 [Thread-7] INFO  com.parser.Main - ✅ Shutdown complete
+2026-02-09 16:28:49.043 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:28:49.044 [main] INFO  com.parser.Main - Product Parser with Real-Time Cookies
+2026-02-09 16:28:49.044 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:28:49.045 [main] INFO  com.parser.config.Config - Loaded configuration from resources
+2026-02-09 16:28:49.045 [main] INFO  com.parser.Main - ✅ Configuration:
+2026-02-09 16:28:49.045 [main] INFO  com.parser.Main -    Token: 8210058948...
+2026-02-09 16:28:49.045 [main] INFO  com.parser.Main -    Username: @multiparse_bot
+2026-02-09 16:28:49.045 [main] INFO  com.parser.Main -    Admin ID: 1080595280
+2026-02-09 16:28:49.046 [main] INFO  com.parser.Main - ✅ Data directory ready
+2026-02-09 16:28:49.047 [main] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки запущен
+2026-02-09 16:28:49.047 [main] INFO  com.parser.Main - ✅ Auto cleanup service started
+2026-02-09 16:28:49.047 [main] INFO  com.parser.Main - 🍪 Инициализация системы cookies...
+2026-02-09 16:28:49.048 [main] INFO  com.parser.service.CookieService - 🍪 Инициализация CookieService...
+2026-02-09 16:28:49.062 [main] WARN  com.parser.service.CookieService - ⚠️ Chrome не найден на сервере. Будет использоваться только файловый кэш.
+2026-02-09 16:28:49.065 [main] INFO  com.parser.service.CookieService - ✅ Chromedriver найден на сервере
+2026-02-09 16:28:49.066 [main] INFO  com.parser.service.CookieService - ✅ Автообновление настроено: каждые 60 минут
+2026-02-09 16:28:49.066 [main] INFO  com.parser.service.CookieService - 🔄 Предварительная загрузка cookies...
+2026-02-09 16:28:49.066 [main] INFO  com.parser.service.CookieService - 🔄 Получение свежих cookies для www.goofish.com
+2026-02-09 16:28:49.067 [main] INFO  com.parser.config.CookieConfig - Loaded cookies from external file: cookies.properties
+2026-02-09 16:28:49.069 [main] INFO  c.p.service.SeleniumCookieFetcher - 🔄 Запуск Selenium для получения cookies Goofish
+2026-02-09 16:28:49.469 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ ChromeDriver настроен
+2026-02-09 16:28:49.475 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Режим: Headless (серверный)
+2026-02-09 16:28:52.939 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Браузер запущен
+2026-02-09 16:28:52.939 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Переход на: https://www.goofish.com
+2026-02-09 16:29:12.841 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Страница успешно загружена (попытка 1)
+2026-02-09 16:29:12.841 [main] INFO  c.p.service.SeleniumCookieFetcher - ⏳ Ожидание генерации cookies (10 секунд)...
+2026-02-09 16:29:31.636 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:29:31.636 [main] INFO  com.parser.Main - Product Parser with Real-Time Cookies
+2026-02-09 16:29:31.636 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:29:31.637 [main] INFO  com.parser.config.Config - Loaded configuration from resources
+2026-02-09 16:29:31.637 [main] INFO  com.parser.Main - ✅ Configuration:
+2026-02-09 16:29:31.637 [main] INFO  com.parser.Main -    Token: 8538627254...
+2026-02-09 16:29:31.637 [main] INFO  com.parser.Main -    Username: @multiparse_bot
+2026-02-09 16:29:31.637 [main] INFO  com.parser.Main -    Admin ID: 1080595280
+2026-02-09 16:29:31.638 [main] INFO  com.parser.Main - ✅ Data directory ready
+2026-02-09 16:29:31.639 [main] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки запущен
+2026-02-09 16:29:31.639 [main] INFO  com.parser.Main - ✅ Auto cleanup service started
+2026-02-09 16:29:31.639 [main] INFO  com.parser.Main - 🍪 Инициализация системы cookies...
+2026-02-09 16:29:31.640 [main] INFO  com.parser.service.CookieService - 🍪 Инициализация CookieService...
+2026-02-09 16:29:31.649 [main] WARN  com.parser.service.CookieService - ⚠️ Chrome не найден на сервере. Будет использоваться только файловый кэш.
+2026-02-09 16:29:31.655 [main] INFO  com.parser.service.CookieService - ✅ Chromedriver найден на сервере
+2026-02-09 16:29:31.656 [main] INFO  com.parser.service.CookieService - ✅ Автообновление настроено: каждые 60 минут
+2026-02-09 16:29:31.656 [main] INFO  com.parser.service.CookieService - 🔄 Предварительная загрузка cookies...
+2026-02-09 16:29:31.656 [main] INFO  com.parser.service.CookieService - 🔄 Получение свежих cookies для www.goofish.com
+2026-02-09 16:29:31.657 [main] INFO  com.parser.config.CookieConfig - Loaded cookies from external file: cookies.properties
+2026-02-09 16:29:31.659 [main] INFO  c.p.service.SeleniumCookieFetcher - 🔄 Запуск Selenium для получения cookies Goofish
+2026-02-09 16:29:31.885 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ ChromeDriver настроен
+2026-02-09 16:29:31.887 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Режим: Headless (серверный)
+2026-02-09 16:29:34.560 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Браузер запущен
+2026-02-09 16:29:34.560 [main] INFO  c.p.service.SeleniumCookieFetcher - 🌐 Переход на: https://www.goofish.com
+2026-02-09 16:29:49.209 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Страница успешно загружена (попытка 1)
+2026-02-09 16:29:49.210 [main] INFO  c.p.service.SeleniumCookieFetcher - ⏳ Ожидание генерации cookies (10 секунд)...
+2026-02-09 16:30:01.300 [main] INFO  c.p.service.SeleniumCookieFetcher - 🍪 Получение cookies...
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Результаты получения cookies:
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher - 📦 Всего cookies: 10
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher - 🎯 Ключевые cookies:
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    _m_h5_tk                 : 0e68c42fc134ae5d3b8bcd116348c34b_1770653857758
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    _m_h5_tk_enc             : 50510020580a21d9e39f6b279dbd7ff8
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    _samesite_flag_          : true
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    _tb_token_               : eb9551541ea17
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    cna                      : Qs8QIn1Gg0wCAcJXLfO3jopD
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    cookie2                  : 13475dde7c830d24dd97214660eeeb8e
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    mtop_partitioned_detect  : 1
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    t                        : 4761715eaa56ba5364cd86301a3b35cb
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    tfstk                    : gdRxfycnb4UvzLlSvSDoSTkQu9guMYYq2n8QsGj0C3KJ7hF...
+2026-02-09 16:30:01.355 [main] INFO  c.p.service.SeleniumCookieFetcher -    xlly_s                   : 1
+2026-02-09 16:30:01.503 [main] INFO  c.p.service.SeleniumCookieFetcher - ✅ Браузер закрыт
+2026-02-09 16:30:01.503 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Анализ _m_h5_tk:
+2026-02-09 16:30:01.503 [main] INFO  c.p.service.SeleniumCookieFetcher -    Токен: 0e68c42fc134ae5d3...
+2026-02-09 16:30:01.503 [main] INFO  c.p.service.SeleniumCookieFetcher -    Время: 1770653857758
+2026-02-09 16:30:01.503 [main] INFO  c.p.service.SeleniumCookieFetcher - 📊 Валидация cookies: ✅ УСПЕХ (найдено 3/3 ключевых)
+2026-02-09 16:30:01.512 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: www.goofish.com
+2026-02-09 16:30:01.513 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: h5api.m.goofish.com
+2026-02-09 16:30:01.513 [main] INFO  com.parser.config.CookieConfig - Cookies updated for domain: m.goofish.com
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - 💾 Cookies сохранены в: cookies.properties
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - ✅ Получены свежие cookies, 10 элементов
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - ✅ CookieService инициализирован
+2026-02-09 16:30:01.514 [main] INFO  com.parser.Main - 🧪 Проверка cookies перед запуском...
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - 🧪 Тестирование cookies (попытка 1/3)...
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - ✅ Cookies доступны, длина: 656 символов
+2026-02-09 16:30:01.514 [main] INFO  com.parser.service.CookieService - 📊 Ключевые cookies:
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    ✅ _m_h5_tk: 0e68c42fc134ae5d3b8bcd11634...
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    ✅ _tb_token_: eb9551541ea17
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    ✅ cna: Qs8QIn1Gg0wCAcJXLfO3jopD
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    ✅ cookie2: 13475dde7c830d24dd97214660e...
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    ✅ t: 4761715eaa56ba5364cd86301a3...
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService - 📊 Анализ _m_h5_tk:
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    Токен: 0e68c42fc134ae5d3...
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService -    Время: 1770653857758
+2026-02-09 16:30:01.515 [main] INFO  com.parser.service.CookieService - 📊 Итог тестирования: ✅ УСПЕХ (найдено 5/5 ключевых cookies)
+2026-02-09 16:30:01.515 [main] INFO  com.parser.Main - ✅ Cookies работают корректно
+2026-02-09 16:30:01.516 [main] INFO  com.parser.Main - ✅ ThreadManager initialized
+2026-02-09 16:30:01.516 [main] INFO  com.parser.Main - 🤖 Initializing Telegram bot...
+2026-02-09 16:30:01.650 [main] INFO  c.parser.telegram.TelegramBotService - TelegramBotService initialized
+2026-02-09 16:30:01.651 [main] INFO  c.p.t.TelegramNotificationService - TelegramNotificationService initialized with bot instance
+2026-02-09 16:30:02.559 [main] INFO  c.parser.telegram.TelegramBotService - ✅ User command menu configured
+2026-02-09 16:30:02.703 [main] INFO  c.parser.telegram.TelegramBotService - ✅ Admin command menu configured for 1080595280
+2026-02-09 16:30:02.703 [main] INFO  com.parser.Main - ✅ Telegram bot registered and running
+2026-02-09 16:30:02.703 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:30:02.703 [main] INFO  com.parser.Main - ✅ Application started successfully!
+2026-02-09 16:30:02.703 [main] INFO  com.parser.Main - 👑 Admin ID: 1080595280
+2026-02-09 16:30:02.703 [main] INFO  com.parser.Main - 🍪 Dynamic cookies: true
+2026-02-09 16:30:02.704 [main] INFO  com.parser.storage.WhitelistManager - Loading whitelist from whitelist.txt. Found 8 lines
+2026-02-09 16:30:02.705 [main] INFO  com.parser.storage.WhitelistManager - ✅ Loaded 5 users from whitelist
+2026-02-09 16:30:02.705 [main] INFO  com.parser.Main - 📋 Users: 5
+2026-02-09 16:30:02.705 [main] INFO  com.parser.Main - ============================================================
+2026-02-09 16:30:02.705 [main] INFO  com.parser.Main - ⏳ Application is running...
+2026-02-09 16:30:31.813 [pool-4-thread-1] INFO  com.parser.parser.ParserFactory - Registered parser for: goofish
+2026-02-09 16:30:52.013 [pool-4-thread-1] INFO  c.p.storage.UserSentProductsManager - Добавлено 4 товаров в историю отправленных для пользователя 1080595280
+2026-02-09 16:31:19.193 [pool-4-thread-1] INFO  c.p.storage.UserSentProductsManager - Добавлено 191 товаров в историю отправленных для пользователя 1080595280
+2026-02-09 16:33:06.356 [Thread-7] INFO  com.parser.Main - 🛑 Получен сигнал завершения...
+2026-02-09 16:33:06.361 [Thread-7] INFO  com.parser.Main - 🛑 Shutting down...
+2026-02-09 16:33:36.378 [Thread-7] INFO  c.parser.service.AutoCleanupService - Сервис автоочистки остановлен
+2026-02-09 16:33:36.393 [Thread-7] INFO  com.parser.service.CookieService - 🛑 CookieService остановлен
+2026-02-09 16:33:36.394 [Thread-7] INFO  com.parser.Main - ✅ Shutdown complete

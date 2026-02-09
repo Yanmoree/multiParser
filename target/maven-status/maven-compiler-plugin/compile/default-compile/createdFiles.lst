@@ -6,13 +6,11 @@ com/parser/storage/FileStorage.class
 com/parser/service/SeleniumCookieFetcher.class
 com/parser/parser/ParserFactory.class
 com/parser/util/HttpUtils.class
-com/parser/test/SimpleTest.class
 com/parser/service/CookieService.class
 com/parser/test/ApiTester.class
 com/parser/config/Config.class
 com/parser/storage/UserSentProductsManager.class
 com/parser/Main.class
-com/parser/service/RealTimeCookieService.class
 com/parser/service/AutoCleanupService.class
 com/parser/telegram/TelegramNotificationService.class
 com/parser/config/ParserSettings.class

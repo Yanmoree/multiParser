@@ -61,16 +61,23 @@ public abstract class BaseParser implements SiteParser {
                     break;
                 }
 
-                // Фильтруем по возрасту
-                List<Product> filtered = new ArrayList<>();
-                for (Product p : products) {
-                    if (p.getAgeMinutes() <= maxAgeMinutes) {
-                        filtered.add(p);
+                // Фильтруем по возрасту (если maxAgeMinutes > 0)
+                List<Product> filtered;
+                if (maxAgeMinutes > 0) {
+                    filtered = new ArrayList<>();
+                    for (Product p : products) {
+                        if (p.getAgeMinutes() <= maxAgeMinutes) {
+                            filtered.add(p);
+                        }
                     }
+                    logger.info("Page {}: found {} products ({} after age filter)", page, products.size(), filtered.size());
+                } else {
+                    // Без фильтра по возрасту - берём все товары
+                    filtered = products;
+                    logger.info("Page {}: found {} products (no age filter)", page, products.size());
                 }
 
                 allProducts.addAll(filtered);
-                logger.info("Page {}: found {} products ({} after age filter)", page, products.size(), filtered.size());
 
                 if (filtered.size() < rowsPerPage) break;
 

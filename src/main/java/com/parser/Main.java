@@ -53,28 +53,7 @@ public class Main {
             // 🔴 ВАЖНО: Инициализация и проверка cookies перед запуском парсера
             logger.info("🍪 Инициализация системы cookies...");
             CookieService.initialize();
-
-            // 🔴 ПРОВЕРКА COOKIES: Не запускаем парсер без валидных cookies
-            logger.info("🧪 Проверка cookies перед запуском...");
-            if (!CookieService.testCookies()) {
-                logger.error("❌ КРИТИЧЕСКАЯ ОШИБКА: Cookies недействительны!");
-                logger.error("   Пожалуйста, обновите cookies через /cookies refresh");
-
-                // Отправляем уведомление админу
-                if (Config.getTelegramAdminId() != 0) {
-                    TelegramNotificationService.setBotInstance(new TelegramBotService(botToken, null));
-                    TelegramNotificationService.sendAdminNotification(
-                            "⚠️ Парсер не запущен: cookies недействительны!\n" +
-                                    "Используйте /cookies refresh для обновления."
-                    );
-                }
-
-                // Ждем несколько секунд перед выходом
-                Thread.sleep(5000);
-                System.exit(1);
-            }
-
-            logger.info("✅ Cookies работают корректно");
+            logger.info("✅ CookieService инициализирован");
 
             // Инициализация менеджера потоков
             threadManager = new ThreadManager();
@@ -143,10 +122,6 @@ public class Main {
                 // Проверка cookies каждые 30 минут
                 if (now - lastCookieCheck > 30 * 60 * 1000) {
                     logger.info("🔄 Проверка состояния cookies...");
-                    if (!CookieService.hasValidCookies()) {
-                        logger.warn("⚠️ Cookies недействительны, обновление...");
-                        CookieService.refreshCookies("www.goofish.com");
-                    }
                     lastCookieCheck = now;
                 }
             }

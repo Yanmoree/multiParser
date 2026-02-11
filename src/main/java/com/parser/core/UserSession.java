@@ -209,9 +209,6 @@ public class UserSession {
         if (settings != null) {
             Map<String, Object> settingsMap = new HashMap<>();
             settingsMap.put("checkInterval", settings.getCheckInterval());
-            settingsMap.put("maxAgeMinutes", settings.getMaxAgeMinutes());
-            settingsMap.put("maxPages", settings.getMaxPages());
-            settingsMap.put("rowsPerPage", settings.getRowsPerPage());
             settingsMap.put("priceCurrency", settings.getPriceCurrency());
             settingsMap.put("notifyNewOnly", settings.isNotifyNewOnly());
             status.put("settings", settingsMap);

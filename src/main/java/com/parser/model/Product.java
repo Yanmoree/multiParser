@@ -24,6 +24,7 @@ public class Product {
     private String category;
     private boolean isNew;
     private long foundTimestamp;
+    private Long publishTime; // Unix timestamp в миллисекундах
 
     public Product() {
         this.images = new ArrayList<>();
@@ -184,22 +185,40 @@ public class Product {
         this.foundTimestamp = foundTimestamp;
     }
 
+    @JsonProperty("publishTime")
+    public Long getPublishTime() {
+        return publishTime;
+    }
+
+    public void setPublishTime(Long publishTime) {
+        this.publishTime = publishTime;
+    }
+
     // Методы для конвертации цены
 
     @JsonIgnore
     public double getPriceRubles() {
+        // Для Mercari (йены) используем другой курс
+        if ("mercari".equalsIgnoreCase(site)) {
+            return Math.round(price * ParserSettings.getCurrencyRate(
+                    ParserSettings.CURRENCY_YEN, ParserSettings.CURRENCY_RUBLES) * 100.0) / 100.0;
+        }
+        // Для GooFish (юани)
         return Math.round(price * ParserSettings.getCurrencyRate(
                 ParserSettings.CURRENCY_YUAN, ParserSettings.CURRENCY_RUBLES) * 100.0) / 100.0;
     }
 
     @JsonIgnore
     public String getPriceDisplay() {
-        return String.format("%.2f ¥", price);
+        if ("mercari".equalsIgnoreCase(site)) {
+            return String.format("¥%.0f", price); // Йены без десятичных
+        }
+        return String.format("%.2f ¥", price); // Юани
     }
 
     @JsonIgnore
     public String getPriceDisplayRub() {
-        return String.format("%.2f руб.", getPriceRubles());
+        return String.format("%.0f руб.", getPriceRubles());
     }
 
     @JsonIgnore
@@ -209,6 +228,12 @@ public class Product {
         } else {
             return getPriceDisplay();
         }
+    }
+    
+    @JsonIgnore
+    public String getFullPriceDisplay() {
+        // Формат: "¥1000 (~650₽)" или "100¥ (~1400₽)"
+        return String.format("%s (~%.0f₽)", getPriceDisplay(), getPriceRubles());
     }
 
     // Методы для удобства

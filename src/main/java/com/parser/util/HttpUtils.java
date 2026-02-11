@@ -173,11 +173,25 @@ public class HttpUtils {
     public static String sendPostRequest(String url, String jsonBody) throws Exception {
         return sendPostRequest(url, jsonBody, getDefaultUserAgent(), true);
     }
+    
+    /**
+     * Отправка POST запроса с дополнительными заголовками
+     */
+    public static String sendPostRequest(String url, String jsonBody, Map<String, String> headers) throws Exception {
+        return sendPostRequest(url, jsonBody, getDefaultUserAgent(), false, headers);
+    }
 
     /**
      * Отправка POST запроса с расширенными параметрами
      */
     public static String sendPostRequest(String url, String jsonBody, String userAgent, boolean useCookies) throws Exception {
+        return sendPostRequest(url, jsonBody, userAgent, useCookies, null);
+    }
+
+    /**
+     * Отправка POST запроса с дополнительными заголовками
+     */
+    public static String sendPostRequest(String url, String jsonBody, String userAgent, boolean useCookies, Map<String, String> additionalHeaders) throws Exception {
         logger.debug("Sending POST request to: {}", url);
 
         HttpPost request = new HttpPost(url);
@@ -185,6 +199,15 @@ public class HttpUtils {
         request.setHeader(HttpHeaders.CONTENT_TYPE, "application/json");
         request.setHeader(HttpHeaders.ACCEPT, "application/json");
         request.setHeader(HttpHeaders.ACCEPT_ENCODING, "gzip, deflate, br");
+
+        // Добавляем дополнительные заголовки
+        if (additionalHeaders != null) {
+            for (Map.Entry<String, String> entry : additionalHeaders.entrySet()) {
+                request.setHeader(entry.getKey(), entry.getValue());
+                logger.debug("Added header: {} = {}", entry.getKey(), 
+                        entry.getValue().length() > 50 ? entry.getValue().substring(0, 50) + "..." : entry.getValue());
+            }
+        }
 
         if (jsonBody != null && !jsonBody.isEmpty()) {
             request.setEntity(new StringEntity(jsonBody, StandardCharsets.UTF_8));
@@ -206,11 +229,22 @@ public class HttpUtils {
                 logger.debug("POST response length: {} chars", content.length());
                 return content;
             } else {
-                throw new Exception("HTTP POST error: " + statusCode);
+                // Логируем тело ответа при ошибке для отладки
+                String errorBody = "";
+                try {
+                    errorBody = EntityUtils.toString(response.getEntity(), StandardCharsets.UTF_8);
+                    logger.error("HTTP POST error {} response body: {}", statusCode, 
+                            errorBody.length() > 500 ? errorBody.substring(0, 500) + "..." : errorBody);
+                } catch (Exception e) {
+                    logger.debug("Could not read error response body");
+                }
+                throw new Exception("HTTP POST error: " + statusCode + (errorBody.isEmpty() ? "" : " - " + errorBody));
             }
         }
     }
 
+
+    
     /**
      * Извлечение домена из URL
      */

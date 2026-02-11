@@ -5,9 +5,10 @@ import com.parser.model.Product;
 import com.parser.model.UserSettings;
 import com.parser.parser.ParserFactory;
 import com.parser.parser.SiteParser;
+import com.parser.parser.GoofishParser;
+import com.parser.parser.MercariApiParser;
 import com.parser.service.CookieService;
 import com.parser.storage.UserDataManager;
-import com.parser.storage.UserSentProductsManager;
 import com.parser.storage.WhitelistManager;
 import com.parser.telegram.TelegramNotificationService;
 
@@ -46,18 +47,18 @@ public class ThreadManager {
 
     public boolean startUserParser(long userId) {
         if (!WhitelistManager.isUserAllowed(userId)) {
-            TelegramNotificationService.sendMessage(userId, "❌ You are not authorized to use this bot");
+            TelegramNotificationService.sendMessage(userId, "❌ У вас нет доступа к боту");
             return false;
         }
 
         if (userSessions.containsKey(userId) && userSessions.get(userId).isRunning()) {
-            TelegramNotificationService.sendMessage(userId, "⚠️ Parser already running");
+            TelegramNotificationService.sendMessage(userId, "⚠️ Парсер уже запущен");
             return false;
         }
 
         List<String> queries = UserDataManager.getUserQueries(userId);
         if (queries.isEmpty()) {
-            TelegramNotificationService.sendMessage(userId, "📭 No search queries added. Use /addquery");
+            TelegramNotificationService.sendMessage(userId, "📭 Нет поисковых запросов. Добавьте: /addquery");
             return false;
         }
 
@@ -68,7 +69,7 @@ public class ThreadManager {
         threadPool.submit(() -> runUserParser(session));
 
         TelegramNotificationService.sendMessage(userId,
-                "✅ Parser started!\nQueries: " + queries.size() + "\nCheck interval: " + settings.getCheckInterval() + " sec");
+                "✅ Парсер запущен!\n📋 Запросов: " + queries.size() + "\n⏱ Интервал проверки: " + settings.getCheckInterval() + " сек");
 
         return true;
     }
@@ -78,19 +79,19 @@ public class ThreadManager {
         session.setRunning(true);
 
         try {
-            SiteParser parser = ParserFactory.createParser("goofish");
+            // Создаём парсеры с поддержкой searchNewProducts
+            GoofishParser goofishParser = new GoofishParser();
+            MercariApiParser mercariParser = new MercariApiParser(); // API парсер с BrowserMob Proxy
 
             while (session.isRunning() && !Thread.currentThread().isInterrupted()) {
                 for (String query : session.getQueries()) {
                     if (!session.isRunning()) break;
 
+                    // Парсим GooFish - используем новую логику с временем публикации
                     try {
-                        List<Product> products = parser.search(
-                                query,
-                                session.getSettings().getMaxPages(),
-                                session.getSettings().getRowsPerPage(),
-                                session.getSettings().getMaxAgeMinutes()
-                        );
+                        // searchNewProducts: при первом запуске возвращает 1 товар,
+                        // при последующих - только новые (новее сохранённого времени)
+                        List<Product> products = goofishParser.searchNewProducts(query, userId, 1);
 
                         totalRequestsMade++;
                         session.incrementRequestsMade();
@@ -98,7 +99,8 @@ public class ThreadManager {
                         if (!products.isEmpty()) {
                             session.addProductsFound(products.size());
                             totalProductsFound += products.size();
-                            sendProductNotifications(userId, products, query, session.getSettings());
+                            // Отправляем напрямую - фильтрация уже выполнена в searchNewProducts
+                            sendNewProductNotifications(userId, products, query, session.getSettings());
                             UserDataManager.addUserProducts(userId, products);
                         }
 
@@ -106,8 +108,30 @@ public class ThreadManager {
 
                     } catch (Exception e) {
                         session.incrementErrors();
-                        session.setLastError("Search error: " + e.getMessage());
-                        Thread.sleep(5000);
+                        session.setLastError("GooFish error: " + e.getMessage());
+                    }
+
+                    if (!session.isRunning()) break;
+
+                    // Парсим Mercari - используем новую логику с временем публикации
+                    try {
+                        List<Product> mercariProducts = mercariParser.searchNewProducts(userId, query, 1);
+
+                        totalRequestsMade++;
+                        session.incrementRequestsMade();
+
+                        if (!mercariProducts.isEmpty()) {
+                            session.addProductsFound(mercariProducts.size());
+                            totalProductsFound += mercariProducts.size();
+                            sendNewProductNotifications(userId, mercariProducts, query + " (Mercari)", session.getSettings());
+                            UserDataManager.addUserProducts(userId, mercariProducts);
+                        }
+
+                        Thread.sleep(3000); // Задержка между парсерами
+
+                    } catch (Exception e) {
+                        session.incrementErrors();
+                        session.setLastError("Mercari error: " + e.getMessage());
                     }
                 }
 
@@ -127,47 +151,28 @@ public class ThreadManager {
         } finally {
             session.setRunning(false);
             userSessions.remove(userId);
-            String message = String.format("🛑 Parser stopped\nTotal found: %d products\nErrors: %d",
+            String message = String.format("🛑 Парсер остановлен\n📦 Найдено товаров: %d\n❌ Ошибок: %d",
                     session.getTotalProductsFound(), session.getErrorsCount());
             TelegramNotificationService.sendMessage(userId, message);
         }
     }
 
-    private void sendProductNotifications(long userId, List<Product> products, String query, UserSettings settings) {
+    /**
+     * Новый метод отправки уведомлений - без проверки по ID,
+     * т.к. фильтрация уже выполнена в searchNewProducts() по времени публикации
+     */
+    private void sendNewProductNotifications(long userId, List<Product> products, String query, UserSettings settings) {
         if (products == null || products.isEmpty()) {
             return;
         }
 
-        Set<String> productIds = new HashSet<>();
-        Map<String, Product> productMap = new HashMap<>();
-
-        for (Product p : products) {
-            productIds.add(p.getId());
-            productMap.put(p.getId(), p);
-        }
-
-        Set<String> sentProductIds = UserSentProductsManager.getSentProductsForUser(userId);
-        Set<String> newProductIds = new HashSet<>();
-
-        for (String productId : productIds) {
-            if (!sentProductIds.contains(productId)) {
-                newProductIds.add(productId);
-            }
-        }
-
-        if (newProductIds.isEmpty()) {
-            return;
-        }
-
-        List<Product> productsToSend = new ArrayList<>();
-        for (String productId : newProductIds) {
-            Product p = productMap.get(productId);
-            if (p != null) {
-                productsToSend.add(p);
-            }
-        }
-
-        UserSentProductsManager.markProductsAsSent(userId, newProductIds);
+        // Сортируем по времени публикации (сначала новые)
+        List<Product> productsToSend = new ArrayList<>(products);
+        productsToSend.sort((a, b) -> {
+            Long t1 = a.getPublishTime() != null ? a.getPublishTime() : 0L;
+            Long t2 = b.getPublishTime() != null ? b.getPublishTime() : 0L;
+            return t2.compareTo(t1); // Новые сверху
+        });
 
         String summary = String.format("🔍 Найдено <b>%d новых товаров</b> по запросу: <i>%s</i>\n\n",
                 productsToSend.size(), escapeHtml(query));
@@ -225,19 +230,30 @@ public class ThreadManager {
                 escapeHtml(p.getUrl()),
                 escapeHtml(fullTitle));
 
-        double priceYuan = p.getPrice();
-        double priceRub = priceYuan * 12;
-        String price = String.format("💰 <b>%.0f ¥</b> (≈%.0f руб.)",
-                priceYuan, priceRub);
+        // Разные курсы для Mercari (йены) и GooFish (юани)
+        double priceOriginal = p.getPrice();
+        double priceRub;
+        String priceStr;
+        String platform;
+        
+        if ("mercari".equalsIgnoreCase(p.getSite())) {
+            // Mercari - йены, курс ~0.65 руб/йена
+            priceRub = priceOriginal * 0.65;
+            priceStr = String.format("💰 <b>¥%.0f</b> (≈%.0f руб.) 🇯🇵", priceOriginal, priceRub);
+            platform = "Mercari";
+        } else {
+            // GooFish - юани, курс ~14 руб/юань
+            priceRub = priceOriginal * 14;
+            priceStr = String.format("💰 <b>%.0f ¥</b> (≈%.0f руб.) 🇨🇳", priceOriginal, priceRub);
+            platform = "GooFish";
+        }
 
         String age = String.format("⏳ %s", p.getAgeDisplay());
 
-        String location = "";
-        if (p.getLocation() != null && !p.getLocation().isEmpty() && !"Не указано".equals(p.getLocation())) {
-            location = String.format("\n📍 %s", escapeHtml(p.getLocation()));
-        }
+        // Показываем платформу вместо города
+        String platformStr = String.format("\n📍 %s", platform);
 
-        return String.format("%s\n\n%s\n%s%s", titleLink, price, age, location);
+        return String.format("%s\n\n%s\n%s%s", titleLink, priceStr, age, platformStr);
     }
 
     private String escapeHtml(String text) {

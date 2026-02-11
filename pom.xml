@@ -31,6 +31,13 @@
             <version>20231013</version>
         </dependency>
 
+        <!-- JWT/DPoP generation -->
+        <dependency>
+            <groupId>com.nimbusds</groupId>
+            <artifactId>nimbus-jose-jwt</artifactId>
+            <version>9.37.3</version>
+        </dependency>
+
 
         <dependency>
             <groupId>io.github.bonigarcia</groupId>
@@ -64,6 +71,13 @@
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
             <version>${selenium.version}</version>
+        </dependency>
+        
+        <!-- BrowserMob Proxy для перехвата HTTP запросов -->
+        <dependency>
+            <groupId>net.lightbody.bmp</groupId>
+            <artifactId>browsermob-core</artifactId>
+            <version>2.1.5</version>
         </dependency>
 
 

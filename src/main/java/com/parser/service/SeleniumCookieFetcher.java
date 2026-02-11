@@ -1,348 +1,157 @@
 package com.parser.service;
 
-import io.github.bonigarcia.wdm.WebDriverManager;
-import org.openqa.selenium.*;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
+import org.openqa.selenium.Cookie;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.time.Duration;
-import java.util.*;
-import java.util.concurrent.TimeUnit;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Set;
 
 /**
- * Сервис для получения cookies через Selenium - ИСПРАВЛЕННЫЙ ДЛЯ СЕРВЕРА
+ * Класс для получения cookies через Selenium
  */
 public class SeleniumCookieFetcher {
     private static final Logger logger = LoggerFactory.getLogger(SeleniumCookieFetcher.class);
-
+    
+    private static final String GOOFISH_URL = "https://www.goofish.com";
+    private static final int PAGE_LOAD_TIMEOUT = 30;
+    private static final int WAIT_FOR_COOKIES = 5000;
+    
+    // Ключевые cookies для валидации
+    private static final String[] KEY_COOKIES = {"_m_h5_tk", "_tb_token_", "cna", "cookie2", "t"};
+    
     /**
-     * Основной метод получения cookies для Goofish - ИСПРАВЛЕННЫЙ ДЛЯ СЕРВЕРА
+     * Получение свежих cookies в headless режиме
      */
-    public static Map<String, String> fetchGoofishCookies(boolean headless) {
-        logger.info("🔄 Запуск Selenium для получения cookies Goofish");
-        System.out.println("=".repeat(60));
-        System.out.println("🔄 АВТОМАТИЧЕСКОЕ ПОЛУЧЕНИЕ COOKIES GOOFISH");
-        System.out.println("=".repeat(60));
-
+    public static Map<String, String> getFreshCookies() {
+        return fetchCookies(true);
+    }
+    
+    /**
+     * Получение свежих cookies с GUI (для отладки)
+     */
+    public static Map<String, String> getFreshCookiesWithGUI() {
+        return fetchCookies(false);
+    }
+    
+    /**
+     * Основной метод получения cookies
+     */
+    private static Map<String, String> fetchCookies(boolean headless) {
         WebDriver driver = null;
+        Map<String, String> cookies = new HashMap<>();
+        
         try {
-            // 1. Настройка WebDriver
-            WebDriverManager.chromedriver().setup();
-            logger.info("✅ ChromeDriver настроен");
-
-            // 2. Конфигурация Chrome - ОПТИМИЗИРОВАННАЯ ДЛЯ СЕРВЕРА
-            ChromeOptions options = new ChromeOptions();
-
-            // 🔴 ОСНОВНОЕ ИСПРАВЛЕНИЕ: Используем старый headless режим для стабильности
+            logger.info("🌐 Запуск Selenium для получения cookies (headless: {})", headless);
+            
+            FirefoxOptions options = new FirefoxOptions();
+            
             if (headless) {
-                // Старый headless режим для совместимости
                 options.addArguments("--headless");
-                options.addArguments("--no-sandbox");
-                options.addArguments("--disable-dev-shm-usage");
-                options.addArguments("--disable-gpu");
-                options.addArguments("--window-size=1920,1080");
-                options.addArguments("--remote-debugging-port=9222");
-                logger.info("🌐 Режим: Headless (серверный)");
-            } else {
-                logger.info("🌐 Режим: С GUI");
             }
-
-            // 🔴 ОСНОВНЫЕ АРГУМЕНТЫ ДЛЯ СЕРВЕРА
-            options.addArguments("--disable-blink-features=AutomationControlled");
-            options.addArguments("--disable-features=VizDisplayCompositor");
-
-            // 🔴 УМЕНЬШЕННЫЙ НАБОР АРГУМЕНТОВ ДЛЯ СТАБИЛЬНОСТИ
-            options.addArguments("--disable-extensions");
-            options.addArguments("--disable-logging");
-            options.addArguments("--log-level=3");
-            options.addArguments("--disable-web-security");
-            options.addArguments("--allow-running-insecure-content");
-            options.addArguments("--ignore-certificate-errors");
-
-            // 🔴 USER-AGENT ДЛЯ ОБХОДА ДЕТЕКЦИИ
-            String userAgent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
-            options.addArguments("--user-agent=" + userAgent);
-
-            // 🔴 ЭКСПЕРИМЕНТАЛЬНЫЕ ОПЦИИ
-            options.setExperimentalOption("excludeSwitches", Arrays.asList(
-                    "enable-automation",
-                    "enable-logging"
-            ));
-            options.setExperimentalOption("useAutomationExtension", false);
-
-            Map<String, Object> prefs = new HashMap<>();
-            prefs.put("credentials_enable_service", false);
-            prefs.put("profile.password_manager_enabled", false);
-            options.setExperimentalOption("prefs", prefs);
-
-            // 3. Запуск браузера
-            driver = new ChromeDriver(options);
-
-            // Установка таймаутов
-            driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(60));
-            driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
-
-            logger.info("✅ Браузер запущен");
-
-            // 4. ПЕРЕХОД НА GOOFISH
-            String url = "https://www.goofish.com";
-            logger.info("🌐 Переход на: {}", url);
-
-            int maxRetries = 3;
-            boolean pageLoaded = false;
-
-            for (int retry = 1; retry <= maxRetries; retry++) {
-                try {
-                    driver.get(url);
-
-                    // Ждем загрузки страницы
-                    new WebDriverWait(driver, Duration.ofSeconds(30)).until(
-                            webDriver -> ((JavascriptExecutor) webDriver)
-                                    .executeScript("return document.readyState").equals("complete")
-                    );
-
-                    logger.info("✅ Страница успешно загружена (попытка {})", retry);
-                    pageLoaded = true;
-                    break;
-
-                } catch (TimeoutException e) {
-                    logger.warn("⚠️ Таймаут при загрузке страницы (попытка {}), пробуем снова...", retry);
-
-                    if (retry < maxRetries) {
-                        Thread.sleep(5000);
-                    }
+            
+            options.addArguments("--width=1920");
+            options.addArguments("--height=1080");
+            options.addArguments("--disable-gpu");
+            options.addArguments("--no-sandbox");
+            options.addArguments("--disable-dev-shm-usage");
+            
+            // User-Agent
+            options.addPreference("general.useragent.override", 
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
+            
+            driver = new FirefoxDriver(options);
+            driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(PAGE_LOAD_TIMEOUT));
+            driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+            
+            logger.info("🔗 Переход на: {}", GOOFISH_URL);
+            driver.get(GOOFISH_URL);
+            
+            // Ждем загрузки страницы и установки cookies
+            Thread.sleep(WAIT_FOR_COOKIES);
+            
+            // Получаем все cookies
+            Set<Cookie> seleniumCookies = driver.manage().getCookies();
+            
+            for (Cookie cookie : seleniumCookies) {
+                cookies.put(cookie.getName(), cookie.getValue());
+            }
+            
+            logger.info("✅ Получено {} cookies", cookies.size());
+            
+            // Логируем ключевые cookies
+            for (String key : KEY_COOKIES) {
+                if (cookies.containsKey(key)) {
+                    String value = cookies.get(key);
+                    logger.debug("   {} = {}", key, 
+                        value.length() > 30 ? value.substring(0, 27) + "..." : value);
                 }
             }
-
-            if (!pageLoaded) {
-                throw new TimeoutException("Не удалось загрузить страницу после " + maxRetries + " попыток");
-            }
-
-            // 5. ОЖИДАНИЕ И ВЗАИМОДЕЙСТВИЕ
-            logger.info("⏳ Ожидание генерации cookies (10 секунд)...");
-            Thread.sleep(10000);
-
-            // Простая прокрутка для инициализации
-            try {
-                JavascriptExecutor js = (JavascriptExecutor) driver;
-                js.executeScript("window.scrollTo(0, document.body.scrollHeight * 0.3);");
-                Thread.sleep(2000);
-            } catch (Exception e) {
-                logger.debug("Не удалось прокрутить страницу: {}", e.getMessage());
-            }
-
-            // 6. ПОЛУЧАЕМ COOKIES
-            logger.info("🍪 Получение cookies...");
-            Set<Cookie> allCookies = driver.manage().getCookies();
-
-            // 7. СОБИРАЕМ И ФИЛЬТРУЕМ COOKIES
-            Map<String, String> goofishCookies = new LinkedHashMap<>();
-
-            // Ключевые cookies для Goofish
-            String[] importantKeys = {
-                    "_m_h5_tk", "_m_h5_tk_enc", "_samesite_flag_", "_tb_token_",
-                    "cna", "cookie2", "mtop_partitioned_detect", "t",
-                    "tfstk", "xlly_s", "isg"
-            };
-
-            for (Cookie cookie : allCookies) {
-                String name = cookie.getName();
-                String value = cookie.getValue();
-                goofishCookies.put(name, value);
-            }
-
-            // Вывод результатов
-            logger.info("📊 Результаты получения cookies:");
-            logger.info("📦 Всего cookies: {}", allCookies.size());
-
-            if (!goofishCookies.isEmpty()) {
-                logger.info("🎯 Ключевые cookies:");
-                for (String key : importantKeys) {
-                    if (goofishCookies.containsKey(key)) {
-                        String val = goofishCookies.get(key);
-                        logger.info("   {}: {}",
-                                String.format("%-25s", key),
-                                val.length() > 50 ? val.substring(0, 47) + "..." : val);
-                    }
-                }
-            }
-
-            return goofishCookies;
-
+            
         } catch (Exception e) {
-            logger.error("❌ Ошибка при получении cookies через Selenium: {}", e.getMessage());
-
-            // 🔴 УЛУЧШЕННАЯ ОБРАБОТКА ОШИБОК ДЛЯ СЕРВЕРА
-            logger.info("🔄 Возвращаем кэшированные cookies из файла...");
-            return getCachedCookies();
-
+            logger.error("❌ Ошибка получения cookies: {}", e.getMessage());
         } finally {
-            // Закрытие браузера
             if (driver != null) {
                 try {
                     driver.quit();
-                    logger.info("✅ Браузер закрыт");
+                    logger.debug("🛑 Браузер закрыт");
                 } catch (Exception e) {
-                    logger.error("⚠️ Ошибка при закрытии браузера: {}", e.getMessage());
+                    logger.warn("⚠️ Ошибка при закрытии браузера: {}", e.getMessage());
                 }
             }
         }
+        
+        return cookies;
     }
-
+    
     /**
-     * Получение свежих cookies (публичный метод)
-     */
-    public static Map<String, String> getFreshCookies() {
-        return fetchGoofishCookies(true);
-    }
-
-    /**
-     * Получение cookies с GUI для отладки
-     */
-    public static Map<String, String> getFreshCookiesWithGUI() {
-        return fetchGoofishCookies(false);
-    }
-
-    /**
-     * Возвращает кэшированные cookies
-     */
-    private static Map<String, String> getCachedCookies() {
-        try {
-            java.util.Properties props = new java.util.Properties();
-            try (java.io.FileInputStream fis = new java.io.FileInputStream("cookies.properties")) {
-                props.load(fis);
-
-                String cookieStr = props.getProperty("www.goofish.com.cookies", "");
-                if (cookieStr.isEmpty()) {
-                    cookieStr = props.getProperty("h5api.m.goofish.com.cookies", "");
-                }
-                if (cookieStr.isEmpty()) {
-                    cookieStr = props.getProperty("m.goofish.com.cookies", "");
-                }
-
-                if (!cookieStr.isEmpty()) {
-                    Map<String, String> cookies = new HashMap<>();
-                    String[] pairs = cookieStr.split("; ");
-                    for (String pair : pairs) {
-                        String[] parts = pair.split("=", 2);
-                        if (parts.length == 2) {
-                            cookies.put(parts[0].trim(), parts[1].trim());
-                        }
-                    }
-
-                    if (!cookies.isEmpty()) {
-                        logger.info("✅ Используем кэшированные cookies из файла");
-                        return cookies;
-                    }
-                }
-            }
-        } catch (Exception e) {
-            logger.warn("⚠️ Не удалось загрузить кэшированные cookies: {}", e.getMessage());
-        }
-
-        return Collections.emptyMap();
-    }
-
-    /**
-     * Валидация полученных cookies
+     * Валидация cookies
      */
     public static boolean validateCookies(Map<String, String> cookies) {
         if (cookies == null || cookies.isEmpty()) {
-            logger.error("❌ Cookies пусты или null");
+            logger.warn("⚠️ Cookies пусты");
             return false;
         }
-
-        // 🔴 МЕНЬШЕ СТРОГАЯ ВАЛИДАЦИЯ ДЛЯ HEADLESS
-        String[] requiredKeys = {"_m_h5_tk", "cna", "t"};
-        int foundCount = 0;
-
-        for (String key : requiredKeys) {
-            if (cookies.containsKey(key)) {
-                foundCount++;
-                String value = cookies.get(key);
-                logger.debug("✅ Найден {}: {}", key,
-                        value.length() > 30 ? value.substring(0, 27) + "..." : value);
-            } else {
-                logger.warn("⚠️ Отсутствует ключевой cookie: {}", key);
+        
+        int validCount = 0;
+        for (String key : KEY_COOKIES) {
+            if (cookies.containsKey(key) && !cookies.get(key).isEmpty()) {
+                validCount++;
             }
         }
-
-        // 🔴 ГЕНЕРИРУЕМ ОТСУТСТВУЮЩИЕ COOKIES
-        if (!cookies.containsKey("cna")) {
-            logger.warn("⚠️ Cookie 'cna' отсутствует, генерируем временный...");
-            String fakeCna = generateFakeCna();
-            cookies.put("cna", fakeCna);
-            foundCount++;
-            logger.info("✅ Сгенерирован временный cna: {}", fakeCna);
+        
+        // Достаточно 3 из 5 ключевых cookies
+        boolean isValid = validCount >= 3;
+        
+        if (isValid) {
+            logger.info("✅ Валидация cookies пройдена ({}/{} ключевых)", validCount, KEY_COOKIES.length);
+        } else {
+            logger.warn("❌ Валидация cookies не пройдена ({}/{} ключевых)", validCount, KEY_COOKIES.length);
         }
-
-        if (!cookies.containsKey("_tb_token_")) {
-            logger.warn("⚠️ Cookie '_tb_token_' отсутствует, генерируем временный...");
-            cookies.put("_tb_token_", generateRandomToken());
-            logger.info("✅ Сгенерирован временный _tb_token_");
-        }
-
-        // Проверяем _m_h5_tk
-        if (cookies.containsKey("_m_h5_tk")) {
-            String mh5tk = cookies.get("_m_h5_tk");
-            if (mh5tk.contains("_")) {
-                String[] parts = mh5tk.split("_", 2);
-                logger.info("📊 Анализ _m_h5_tk:");
-                logger.info("   Токен: {}",
-                        parts[0].length() > 20 ? parts[0].substring(0, 17) + "..." : parts[0]);
-                logger.info("   Время: {}", parts[1]);
-
-                try {
-                    long tokenTime = Long.parseLong(parts[1]);
-                    long currentTime = System.currentTimeMillis();
-                    long age = currentTime - tokenTime;
-
-                    if (age > 24 * 60 * 60 * 1000) { // 24 часа
-                        logger.warn("⚠️ Token _m_h5_tk устарел (возраст: {} часов)", age / (60 * 60 * 1000));
-                    }
-                } catch (NumberFormatException e) {
-                    logger.warn("⚠️ Неверный формат времени в _m_h5_tk");
-                }
-            } else {
-                logger.warn("⚠️ _m_h5_tk не содержит timestamp");
-            }
-        }
-
-        // 🔴 МЕНЬШЕ СТРОГАЯ ВАЛИДАЦИЯ: достаточно 2 из 3 ключевых cookies
-        boolean isValid = foundCount >= 2;
-        logger.info("📊 Валидация cookies: {} (найдено {}/{} ключевых)",
-                isValid ? "✅ УСПЕХ" : "❌ ОШИБКА", foundCount, requiredKeys.length);
-
+        
         return isValid;
     }
-
+    
     /**
-     * Генерация временного cna cookie
+     * Преобразование cookies в строку для HTTP заголовка
      */
-    private static String generateFakeCna() {
-        String chars = "abcdefghijklmnopqrstuvwxyz0123456789";
-        Random random = new Random();
-        StringBuilder cna = new StringBuilder();
-        for (int i = 0; i < 16; i++) {
-            cna.append(chars.charAt(random.nextInt(chars.length())));
+    public static String cookiesToString(Map<String, String> cookies) {
+        if (cookies == null || cookies.isEmpty()) {
+            return "";
         }
-        return cna.toString();
-    }
-
-    /**
-     * Генерация случайного токена
-     */
-    private static String generateRandomToken() {
-        String chars = "abcdefghijklmnopqrstuvwxyz0123456789";
-        Random random = new Random();
-        StringBuilder token = new StringBuilder();
-        for (int i = 0; i < 13; i++) {
-            token.append(chars.charAt(random.nextInt(chars.length())));
+        
+        StringBuilder sb = new StringBuilder();
+        for (Map.Entry<String, String> entry : cookies.entrySet()) {
+            if (sb.length() > 0) {
+                sb.append("; ");
+            }
+            sb.append(entry.getKey()).append("=").append(entry.getValue());
         }
-        return token.toString();
+        return sb.toString();
     }
 }

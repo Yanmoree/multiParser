@@ -17,6 +17,7 @@ public class ParserFactory {
     static {
         // Регистрируем доступные парсеры
         registerParser("goofish", GoofishParser.class);
+        registerParser("mercari", MercariCdpParser.class); // CDP парсер для Mercari
         // Здесь легко добавить новые парсеры:
         // registerParser("taobao", TaobaoParser.class);
         // registerParser("jd", JdParser.class);

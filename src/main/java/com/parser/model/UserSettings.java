@@ -1,6 +1,7 @@
 package com.parser.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.parser.config.Config;
 import com.parser.config.ParserSettings;
@@ -9,14 +10,12 @@ import java.io.Serializable;
 /**
  * Класс настроек пользователя для парсера
  */
+@JsonIgnoreProperties(ignoreUnknown = true)
 public class UserSettings implements Serializable {
     private static final long serialVersionUID = 1L;
 
     // Основные настройки
     private int checkInterval = 300; // секунды
-    private int maxAgeMinutes = 1440; // 24 часа
-    private int maxPages = 3;
-    private int rowsPerPage = 100;
 
     // Валютные настройки
     private String priceCurrency = ParserSettings.CURRENCY_RUBLES;
@@ -41,11 +40,8 @@ public class UserSettings implements Serializable {
     private int maxRetries = 3;
 
     public UserSettings() {
-        // Дефолты берём из config.properties (чтобы совпадало с тем, что тестируется в браузере)
+        // Дефолты берём из config.properties
         setCheckInterval(Config.getDefaultCheckInterval());
-        setMaxAgeMinutes(Config.getDefaultMaxAgeMinutes());
-        setMaxPages(Config.getDefaultMaxPages());
-        setRowsPerPage(Config.getDefaultRowsPerPage());
     }
 
     // Геттеры и сеттеры с валидацией
@@ -59,34 +55,7 @@ public class UserSettings implements Serializable {
         this.checkInterval = ParserSettings.normalizeCheckInterval(checkInterval);
     }
 
-    @JsonProperty("maxAgeMinutes")
-    public int getMaxAgeMinutes() {
-        return maxAgeMinutes;
-    }
 
-    public void setMaxAgeMinutes(int maxAgeMinutes) {
-        this.maxAgeMinutes = ParserSettings.normalizeMaxAge(maxAgeMinutes);
-    }
-
-    @JsonProperty("maxPages")
-    public int getMaxPages() {
-        return maxPages;
-    }
-
-    public void setMaxPages(int maxPages) {
-        this.maxPages = Math.max(ParserSettings.MIN_MAX_PAGES,
-                Math.min(maxPages, ParserSettings.MAX_MAX_PAGES));
-    }
-
-    @JsonProperty("rowsPerPage")
-    public int getRowsPerPage() {
-        return rowsPerPage;
-    }
-
-    public void setRowsPerPage(int rowsPerPage) {
-        this.rowsPerPage = Math.max(ParserSettings.MIN_ROWS_PER_PAGE,
-                Math.min(rowsPerPage, ParserSettings.MAX_ROWS_PER_PAGE));
-    }
 
     @JsonProperty("priceCurrency")
     public String getPriceCurrency() {
@@ -284,25 +253,16 @@ public class UserSettings implements Serializable {
 
     @JsonIgnore
     public boolean isValid() {
-        return ParserSettings.isValidCheckInterval(checkInterval) &&
-                ParserSettings.isValidMaxAge(maxAgeMinutes) &&
-                maxPages >= ParserSettings.MIN_MAX_PAGES &&
-                rowsPerPage >= ParserSettings.MIN_ROWS_PER_PAGE;
+        return ParserSettings.isValidCheckInterval(checkInterval);
     }
 
     @JsonIgnore
     public String getSummary() {
-        return String.format(
-                "Интервал: %d сек, Возраст: %d мин, Страниц: %d, Товаров на странице: %d",
-                checkInterval, maxAgeMinutes, maxPages, rowsPerPage
-        );
+        return String.format("Интервал проверки: %d сек", checkInterval);
     }
 
     @Override
     public String toString() {
-        return String.format(
-                "UserSettings{checkInterval=%d, maxAge=%d, maxPages=%d, rowsPerPage=%d}",
-                checkInterval, maxAgeMinutes, maxPages, rowsPerPage
-        );
+        return String.format("UserSettings{checkInterval=%d}", checkInterval);
     }
 }

@@ -189,9 +189,9 @@ public class TelegramBotService extends TelegramLongPollingBot {
                     return;
                 }
                 if (UserDataManager.addUserQuery(userId, text.trim())) {
-                    sendMessage(userId, "✅ Query added: " + text);
+                    sendMessage(userId, "✅ Запрос добавлен: " + text);
                 } else {
-                    sendMessage(userId, "⚠️ Query already exists");
+                    sendMessage(userId, "⚠️ Запрос уже существует");
                 }
                 userStates.remove(userId);
                 break;
@@ -234,14 +234,14 @@ public class TelegramBotService extends TelegramLongPollingBot {
 
         if (query.trim().isEmpty()) {
             userStates.put(userId, "AWAITING_QUERY");
-            sendMessage(userId, "Enter search query:");
+            sendMessage(userId, "Введите поисковый запрос:");
             return;
         }
 
         if (UserDataManager.addUserQuery(userId, query.trim())) {
-            sendMessage(userId, "✅ Query added: " + query);
+            sendMessage(userId, "✅ Запрос добавлен: " + query);
         } else {
-            sendMessage(userId, "⚠️ Query already exists or limit reached");
+            sendMessage(userId, "⚠️ Запрос уже существует или достигнут лимит");
         }
     }
 
@@ -295,25 +295,14 @@ public class TelegramBotService extends TelegramLongPollingBot {
 
             if (data != null && data.containsKey("setting_key")) {
                 String key = data.get("setting_key");
-                switch (key) {
-                    case "check_interval":
-                        settings.setCheckInterval(intVal);
-                        break;
-                    case "max_age":
-                        settings.setMaxAgeMinutes(intVal);
-                        break;
-                    case "max_pages":
-                        settings.setMaxPages(intVal);
-                        break;
-                    case "rows_per_page":
-                        settings.setRowsPerPage(intVal);
-                        break;
+                if ("check_interval".equals(key)) {
+                    settings.setCheckInterval(intVal);
                 }
                 UserDataManager.saveUserSettings(userId, settings);
-                sendMessage(userId, "✅ Setting saved");
+                sendMessage(userId, "✅ Настройка сохранена");
             }
         } catch (NumberFormatException e) {
-            sendMessage(userId, "❌ Invalid number");
+            sendMessage(userId, "❌ Неверное число");
         } finally {
             userStates.remove(userId);
             userData.remove(userId);
@@ -339,7 +328,7 @@ public class TelegramBotService extends TelegramLongPollingBot {
 
                 ℹ️ Доступ:
                 /start - приветствие/проверка доступа
-                /getid - показать ваш ID (чтобы отправить админу)
+                /getid - показать ваш ID
 
                 🎯 Запросы:
                 /addquery [текст] - добавить запрос
@@ -349,10 +338,7 @@ public class TelegramBotService extends TelegramLongPollingBot {
 
                 ⚙️ Настройки:
                 /settings - показать настройки
-                /settings check_interval <сек>
-                /settings max_age <мин>
-                /settings max_pages <число>
-                /settings rows_per_page <число>
+                /settings check_interval <сек> - интервал проверки
 
                 ▶️ Парсер:
                 /start_parser - запустить
@@ -361,7 +347,7 @@ public class TelegramBotService extends TelegramLongPollingBot {
                 /stats - статистика
 
                 🧹 История:
-                /clearhistory - очистить историю отправленных товаров
+                /clearhistory - очистить историю отправленных
 
                 👑 Админ:
                 /help admin - команды админа
@@ -394,20 +380,13 @@ public class TelegramBotService extends TelegramLongPollingBot {
     private void sendSettingsMenu(long userId) {
         UserSettings s = UserDataManager.getUserSettings(userId);
         String msg = String.format("""
-                ⚙️ Settings:
-                • Interval: %d sec
-                • Max age: %d min
-                • Pages: %d
-                • Rows/page: %d
-                • Currency: %s
+                ⚙️ Настройки:
+                • Интервал проверки: %d сек
+                • Валюта: %s
                 
-                Update with:
-                /settings check_interval <seconds>
-                /settings max_age <minutes>
-                /settings max_pages <number>
-                /settings rows_per_page <number>
-                """, s.getCheckInterval(), s.getMaxAgeMinutes(), s.getMaxPages(),
-                s.getRowsPerPage(), s.getPriceCurrency());
+                Изменить:
+                /settings check_interval <секунды>
+                """, s.getCheckInterval(), s.getPriceCurrency());
         sendMessage(userId, msg);
     }
 
@@ -423,7 +402,7 @@ public class TelegramBotService extends TelegramLongPollingBot {
 
         String[] parts = args.trim().split("\\s+");
         if (parts.length < 2) {
-            sendMessage(userId, "Использование: /settings <параметр> <значение>\nПример: /settings check_interval 300");
+            sendMessage(userId, "Использование: /settings check_interval <секунды>\nПример: /settings check_interval 300");
             return;
         }
 
@@ -433,26 +412,13 @@ public class TelegramBotService extends TelegramLongPollingBot {
         UserSettings settings = UserDataManager.getUserSettings(userId);
         try {
             int intVal = Integer.parseInt(value.trim());
-            switch (key) {
-                case "check_interval":
-                    settings.setCheckInterval(intVal);
-                    break;
-                case "max_age":
-                    settings.setMaxAgeMinutes(intVal);
-                    break;
-                case "max_pages":
-                    settings.setMaxPages(intVal);
-                    break;
-                case "rows_per_page":
-                    settings.setRowsPerPage(intVal);
-                    break;
-                default:
-                    sendMessage(userId, "❌ Неизвестная настройка: " + key + "\nОткрой меню: /settings");
-                    return;
+            if ("check_interval".equals(key)) {
+                settings.setCheckInterval(intVal);
+                UserDataManager.saveUserSettings(userId, settings);
+                sendMessage(userId, "✅ Настройка сохранена.\n" + settings.getSummary());
+            } else {
+                sendMessage(userId, "❌ Неизвестная настройка: " + key + "\nОткрой меню: /settings");
             }
-
-            UserDataManager.saveUserSettings(userId, settings);
-            sendMessage(userId, "✅ Настройка сохранена.\n" + settings.getSummary());
         } catch (NumberFormatException e) {
             sendMessage(userId, "❌ Неверное число: " + value);
         }
@@ -466,17 +432,17 @@ public class TelegramBotService extends TelegramLongPollingBot {
         }
 
         String msg = String.format(
-                "📊 Parser Status:\n\n" +
-                        "Status: %s\n" +
-                        "Products found: %d\n" +
-                        "Requests made: %d\n" +
-                        "Errors: %d\n" +
-                        "Uptime: %s",
+                "📊 Статус парсера:\n\n" +
+                        "Статус: %s\n" +
+                        "Найдено товаров: %d\n" +
+                        "Запросов: %d\n" +
+                        "Ошибок: %d\n" +
+                        "Время работы: %s",
                 status.get("status"),
                 status.get("totalProductsFound"),
                 status.get("requestsMade"),
                 status.get("errorsCount"),
-                status.getOrDefault("uptime", "N/A")
+                status.getOrDefault("uptime", "Н/Д")
         );
 
         sendMessage(userId, msg);
@@ -487,18 +453,18 @@ public class TelegramBotService extends TelegramLongPollingBot {
         Map<String, Object> user = threadManager.getUserStatus(userId);
 
         String msg = String.format("""
-                📊 Statistics:
+                📊 Статистика:
                 
-                Global:
-                • Users: %d
-                • Products: %d
-                • Requests: %d
-                • Threads: %d
+                Общая:
+                • Пользователей: %d
+                • Товаров: %d
+                • Запросов: %d
+                • Потоков: %d
                 
-                Your parser: %s
+                Ваш парсер: %s
                 """, global.get("totalUsers"), global.get("totalProductsFound"),
                 global.get("totalRequestsMade"), global.get("activeThreads"),
-                user == null ? "Not running" : "Running");
+                user == null ? "Не запущен" : "Запущен");
         sendMessage(userId, msg);
     }
 
@@ -520,20 +486,12 @@ public class TelegramBotService extends TelegramLongPollingBot {
         }
 
         if (args.equals("refresh")) {
-            sendMessage(userId, "🔄 Updating cookies...");
-            try {
-                CookieService.refreshCookies("h5api.m.goofish.com");
-                sendMessage(userId, "✅ Cookies updated");
-            } catch (Exception e) {
-                sendMessage(userId, "❌ Error: " + e.getMessage());
-            }
+            sendMessage(userId, "🔄 Clearing cookie cache...");
+            CookieService.clearCache();
+            sendMessage(userId, "✅ Cookie cache cleared");
         } else if (args.equals("status")) {
-            Map<String, Object> stats = CookieService.getCacheStats();
             String msg = "🍪 Cookie status:\n\n" +
-                    "Dynamic: " + Config.isDynamicCookiesEnabled() + "\n" +
-                    "Cached domains: " + stats.getOrDefault("cachedDomains", "N/A") + "\n" +
-                    "Last refresh: " + stats.getOrDefault("lastRefreshTime", "N/A") + "\n" +
-                    "TTL (min): " + stats.getOrDefault("cacheTTLMinutes", "N/A") + "\n";
+                    "Dynamic: " + Config.isDynamicCookiesEnabled() + "\n";
             sendMessage(userId, msg);
         } else if (args.equals("dynamic")) {
             boolean current = Config.isDynamicCookiesEnabled();

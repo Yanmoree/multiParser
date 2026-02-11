@@ -24,8 +24,12 @@ public class ParserSettings {
 
     // Поддерживаемые сайты
     public static final String SITE_GOOFISH = "goofish";
+    public static final String SITE_MERCARI = "mercari";
     public static final String SITE_TAOBAO = "taobao";
     public static final String SITE_JD = "jd";
+    
+    // Курсы валют
+    public static final String CURRENCY_YEN = "yen";
 
     // Статусы парсера
     public static final String STATUS_RUNNING = "running";
@@ -71,6 +75,7 @@ public class ParserSettings {
      */
     public static boolean isSiteSupported(String site) {
         return SITE_GOOFISH.equalsIgnoreCase(site) ||
+                SITE_MERCARI.equalsIgnoreCase(site) ||
                 SITE_TAOBAO.equalsIgnoreCase(site) ||
                 SITE_JD.equalsIgnoreCase(site);
     }
@@ -80,9 +85,13 @@ public class ParserSettings {
      */
     public static double getCurrencyRate(String fromCurrency, String toCurrency) {
         if (CURRENCY_YUAN.equals(fromCurrency) && CURRENCY_RUBLES.equals(toCurrency)) {
-            return 14.0; // Обновленный курс юаня к рублю (январь 2026)
+            return 14.0; // Курс юаня к рублю
         } else if (CURRENCY_RUBLES.equals(fromCurrency) && CURRENCY_YUAN.equals(toCurrency)) {
             return 1.0 / 14.0; // Обратный курс
+        } else if (CURRENCY_YEN.equals(fromCurrency) && CURRENCY_RUBLES.equals(toCurrency)) {
+            return 0.65; // Курс йены к рублю
+        } else if (CURRENCY_RUBLES.equals(fromCurrency) && CURRENCY_YEN.equals(toCurrency)) {
+            return 1.0 / 0.65; // Обратный курс
         }
         return 1.0;
     }
